@@ -1,0 +1,137 @@
+{
+ "budget_start": 30000000,
+ "i": "2480432",
+ "kader_max": 16,
+ "logo": "logo.jpeg",
+ "manager": {
+  "1214929": {
+   "adm": false,
+   "bild": "manager_1214929.jpeg",
+   "n": "Ullinator",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/d4c8e93f833e4de185010cd1924eaf61.jpeg"
+  },
+  "1309746": {
+   "adm": false,
+   "bild": "manager_1309746.jpg",
+   "n": "Simon | Punktelieferanten",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/25fd53db598f498ab80bd409d71022e6.jpe"
+  },
+  "1375901": {
+   "adm": false,
+   "bild": "manager_1375901.jpg",
+   "n": "Melo | Punktelieferanten ",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/2e8283e734e64d19a100dbd635c675c8.jpe"
+  },
+  "1487878": {
+   "adm": true,
+   "bild": "manager_1487878.jpeg",
+   "n": "Poeti",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/a0457540a3f8482caf91a5575c2c785f.jpeg"
+  },
+  "1488133": {
+   "adm": false,
+   "bild": "manager_1488133.png",
+   "n": "KickbaseNerd",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/a1b59c0037574b9ba23909a4f8181907.png"
+  },
+  "1523834": {
+   "adm": false,
+   "bild": "manager_1523834.jpg",
+   "n": "Umut_Doppel10",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/cee0fb19d74c4d60a28e047e3af272a5.jpe"
+  },
+  "1907416": {
+   "adm": false,
+   "bild": "manager_1907416.png",
+   "n": "1. FC Torschuss (Lorenz)",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/12af308002f34ae9b37e1f6bc8aa09ed.png"
+  },
+  "1960480": {
+   "adm": false,
+   "bild": "manager_1960480.jpg",
+   "n": "DoppelZehn_Felix",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/6f9ecc6d937b402b90ec0e17938ea12e.jpe"
+  },
+  "1964838": {
+   "adm": false,
+   "bild": "manager_1964838.jpg",
+   "n": "96.momente",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/890f2d8d885d4c15a5b4379188111ec5.jpe"
+  },
+  "2086212": {
+   "adm": false,
+   "bild": "manager_2086212.jpeg",
+   "n": "Kickbase Kis",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/4e3951214bb94e8682a0f7bebaf584af.jpeg"
+  },
+  "2153833": {
+   "adm": false,
+   "bild": "manager_2153833.jpeg",
+   "n": "Patrick Nießen",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/54145c64997b4005bb5874e59cc775e6.jpeg"
+  },
+  "2172377": {
+   "adm": false,
+   "bild": "manager_2172377.png",
+   "n": "Kickbasekobold ",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/9a8dabe247624ce2bd6094154aba84fc.png"
+  },
+  "44309": {
+   "adm": false,
+   "bild": "manager_44309.jpeg",
+   "n": "datitato",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/61429773c1b946739660104f79d6fe6f.jpeg"
+  },
+  "679772": {
+   "adm": false,
+   "bild": "manager_679772.jpg",
+   "n": "Muri | Laufen Lassen",
+   "sp": null,
+   "status": 3,
+   "tv": null,
+   "uim": "user/d3cfde59d3374cf997ffae88207eb997.jpe"
+  }
+ },
+ "max_je_verein": 3,
+ "mgc": 14,
+ "name": "Kickbase Creator Liga"
+}
