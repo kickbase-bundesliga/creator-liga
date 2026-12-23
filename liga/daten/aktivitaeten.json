@@ -7769,5 +7769,198 @@
   },
   "dt": "2026-12-23T13:43:05Z",
   "t": 3
+ },
+ "13772807225": {
+  "data": {
+   "byr": "datitato",
+   "pi": "9642",
+   "pim": "content/file/0337794cdbe74c759f6ea4c6ac9c796b.png",
+   "pn": "Matsima",
+   "t": 1,
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg",
+   "trp": 14866666
+  },
+  "dt": "2026-12-23T16:01:34Z",
+  "t": 15
+ },
+ "13772976926": {
+  "data": {
+   "byr": "Ullinator",
+   "pi": "32",
+   "pim": "content/file/9b53a17786bd45d8b843b3e188f2ceae.png",
+   "pn": "Karius",
+   "t": 1,
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg",
+   "trp": 17111119
+  },
+  "dt": "2026-12-23T16:34:25Z",
+  "t": 15
+ },
+ "13773133928": {
+  "data": {
+   "fn": "Rayan",
+   "iposl": false,
+   "ln": "Philippe",
+   "mv": 875267,
+   "pi": "6217",
+   "pim": "content/file/585c2df9602d47268fb6aaf32245792c.png",
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg"
+  },
+  "dt": "2026-12-23T17:04:07Z",
+  "t": 3
+ },
+ "13773465026": {
+  "data": {
+   "fn": "Alexander",
+   "iposl": false,
+   "ln": "Schlager",
+   "mv": 500000,
+   "pi": "9600",
+   "pim": "content/file/c677b3706079488a8ee0283db8fdd970.png",
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg"
+  },
+  "dt": "2026-12-23T18:07:09Z",
+  "t": 3
+ },
+ "13773783296": {
+  "data": {
+   "byr": "Poeti",
+   "pi": "3350",
+   "pim": "content/file/d6f20538ad104c5cb3d4ba7d427f874d.png",
+   "pn": "Keidel",
+   "t": 1,
+   "tid": "77",
+   "tim": "content/file/0316d4ec54e94ae4afac4ba34fcec8de.svg",
+   "trp": 15339999
+  },
+  "dt": "2026-12-23T19:03:35Z",
+  "t": 15
+ },
+ "13773783425": {
+  "data": {
+   "d": "Own a team with a value of 125 mil.",
+   "n": "Team value bronze",
+   "t": 400
+  },
+  "dt": "2026-12-23T19:03:35Z",
+  "t": 26
+ },
+ "13773870323": {
+  "data": {
+   "fn": "Timothy",
+   "iposl": false,
+   "ln": "Chandler",
+   "mv": 500000,
+   "pi": "461",
+   "pim": "content/file/e7c03911a4054596904af25c839e49a8.png",
+   "prurl": "pool/players/461.jpg",
+   "tid": "4",
+   "tim": "content/file/422de82bee3b47eb898699d6d27095ba.svg"
+  },
+  "dt": "2026-12-23T19:17:22Z",
+  "t": 3
+ },
+ "13773989087": {
+  "data": {
+   "byr": "Poeti",
+   "pi": "4654",
+   "pim": "content/file/f2c46eb7f8d3482c8bb69240abd7762d.png",
+   "pn": "Kömür",
+   "t": 1,
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg",
+   "trp": 2559999
+  },
+  "dt": "2026-12-23T19:36:27Z",
+  "t": 15
+ },
+ "13774074275": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "8277",
+   "pim": "content/file/e467725d314c414688deb0c9754900e0.png",
+   "pn": "Becker",
+   "t": 1,
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg",
+   "trp": 6699999
+  },
+  "dt": "2026-12-23T19:49:35Z",
+  "t": 15
+ },
+ "13774217657": {
+  "data": {
+   "byr": "KickbaseNerd",
+   "pi": "51",
+   "pim": "content/file/9ecae4fccb2648b8b2bd92c4cac3f955.png",
+   "pn": "Khedira",
+   "t": 1,
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg",
+   "trp": 803022
+  },
+  "dt": "2026-12-23T20:10:50Z",
+  "t": 15
+ },
+ "13774297658": {
+  "data": {
+   "byr": "Patrick Nießen",
+   "pi": "8274",
+   "pim": "content/file/f56e6d60e40c49189c830fb4ff65d4bf.png",
+   "pn": "El Mala",
+   "t": 1,
+   "tid": "28",
+   "tim": "content/file/dca70c4089fd4623932b245c0e81eaba.svg",
+   "trp": 25950000
+  },
+  "dt": "2026-12-23T20:22:58Z",
+  "t": 15
+ },
+ "13774316174": {
+  "data": {
+   "fn": "Konstantinos",
+   "iposl": false,
+   "ln": "Karetsas",
+   "mv": 14608107,
+   "pi": "16378",
+   "pim": "content/file/f4e89a3523cb47e09c5be6702baec885.png",
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg"
+  },
+  "dt": "2026-12-23T20:25:44Z",
+  "t": 3
+ },
+ "13774714751": {
+  "data": {
+   "fn": "Dominik",
+   "iposl": false,
+   "ln": "Kohr",
+   "mv": 885973,
+   "pi": "60",
+   "pim": "content/file/fc6cb9d67771484baa8cd7547280f6cd.png",
+   "prurl": "pool/players/60.jpg",
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg"
+  },
+  "dt": "2026-12-23T21:34:54Z",
+  "t": 3
+ },
+ "13775055296": {
+  "data": {
+   "fn": "Janik",
+   "iposl": false,
+   "ln": "Bachmann",
+   "mv": 500000,
+   "pi": "3307",
+   "pim": "content/file/428a68b3510c4b3ba91bef10ecd9fff2.png",
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg"
+  },
+  "dt": "2026-12-23T22:40:58Z",
+  "t": 3
  }
 }
