@@ -1,0 +1,445 @@
+{
+ "_hinweis": "Rückrunden-Draft Creator-Liga, abgeschrieben aus der Draft-Grafik des Nutzers (23.12.2026). Reihenfolge = Pick-Reihenfolge Runde 1, Snake. Runde 4 = Hidden Gem (bis 2 Mio., 0 €, unverkäuflich). Marktwerte in Mio. €. 'id' = Kickbase-User-ID.",
+ "runden": [
+  "Runde 1",
+  "Runde 2",
+  "Runde 3",
+  "Hidden Gem"
+ ],
+ "manager": [
+  {
+   "name": "96.Momente",
+   "zusatz": "126,3 Mio. €",
+   "id": "1964838",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Olise",
+     "verein": "FCB",
+     "mw": 66.6
+    },
+    {
+     "runde": "R2",
+     "spieler": "Füllkrug",
+     "verein": "SVW",
+     "mw": 28.1
+    },
+    {
+     "runde": "R3",
+     "spieler": "Ginter",
+     "verein": "SCF",
+     "mw": 31.1
+    },
+    {
+     "runde": "HG",
+     "spieler": "Burcu",
+     "verein": "FCU",
+     "mw": 0.5
+    }
+   ]
+  },
+  {
+   "name": "1. FC Torschuss",
+   "zusatz": "Lorenz, 100 Mio.",
+   "id": "1907416",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Kimmich",
+     "verein": "FCB",
+     "mw": 53.4
+    },
+    {
+     "runde": "R2",
+     "spieler": "Guirassy",
+     "verein": "BVB",
+     "mw": 35.8
+    },
+    {
+     "runde": "R3",
+     "spieler": "Musiala",
+     "verein": "FCB",
+     "mw": 10.3
+    },
+    {
+     "runde": "HG",
+     "spieler": "Ilicevic",
+     "verein": "SGE",
+     "mw": 0.5
+    }
+   ]
+  },
+  {
+   "name": "Kickbasenerd",
+   "zusatz": "88,9 Mio. €",
+   "id": "1488133",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Nusa",
+     "verein": "RBL",
+     "mw": 36.4
+    },
+    {
+     "runde": "R2",
+     "spieler": "Orban",
+     "verein": "RBL",
+     "mw": 32.6
+    },
+    {
+     "runde": "R3",
+     "spieler": "Noll",
+     "verein": "SCP",
+     "mw": 18
+    },
+    {
+     "runde": "HG",
+     "spieler": "M. El Mala",
+     "verein": "KOE",
+     "mw": 1.96
+    }
+   ]
+  },
+  {
+   "name": "Doppelzehn_Felix",
+   "zusatz": "100,2 Mio. €",
+   "id": "1960480",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "García",
+     "verein": "B04",
+     "mw": 42.4
+    },
+    {
+     "runde": "R2",
+     "spieler": "Nkunku",
+     "verein": "RBL",
+     "mw": 29.3
+    },
+    {
+     "runde": "R3",
+     "spieler": "Tapsoba",
+     "verein": "B04",
+     "mw": 26.8
+    },
+    {
+     "runde": "HG",
+     "spieler": "Goto",
+     "verein": "SCF",
+     "mw": 1.7
+    }
+   ]
+  },
+  {
+   "name": "Kickbasekobold",
+   "zusatz": "78,5 Mio. €",
+   "id": "2172377",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Maza",
+     "verein": "B04",
+     "mw": 36.4
+    },
+    {
+     "runde": "R2",
+     "spieler": "Matanović",
+     "verein": "SCF",
+     "mw": 29.7
+    },
+    {
+     "runde": "R3",
+     "spieler": "Kabak",
+     "verein": "TSG",
+     "mw": 11.6
+    },
+    {
+     "runde": "HG",
+     "spieler": "Spalt",
+     "verein": "VFB",
+     "mw": 0.9
+    }
+   ]
+  },
+  {
+   "name": "Poeti",
+   "zusatz": "105,6 Mio. €",
+   "id": "1487878",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Mittelstädt",
+     "verein": "VFB",
+     "mw": 33.6
+    },
+    {
+     "runde": "R2",
+     "spieler": "Kane",
+     "verein": "FCB",
+     "mw": 44.5
+    },
+    {
+     "runde": "R3",
+     "spieler": "Bischof",
+     "verein": "FCB",
+     "mw": 25.7
+    },
+    {
+     "runde": "HG",
+     "spieler": "Bolin",
+     "verein": "BMG",
+     "mw": 1.8
+    }
+   ]
+  },
+  {
+   "name": "Umut_Doppel10",
+   "zusatz": "91,7 Mio. €",
+   "id": "1523834",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Díaz",
+     "verein": "FCB",
+     "mw": 45
+    },
+    {
+     "runde": "R2",
+     "spieler": "Baumgartner",
+     "verein": "RBL",
+     "mw": 17.4
+    },
+    {
+     "runde": "R3",
+     "spieler": "Amiri",
+     "verein": "M05",
+     "mw": 28.8
+    },
+    {
+     "runde": "HG",
+     "spieler": "Ullrich",
+     "verein": "BMG",
+     "mw": 0.5
+    }
+   ]
+  },
+  {
+   "name": "Kickbase KIS",
+   "zusatz": "91,5 Mio. €",
+   "id": "2086212",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Pavlović",
+     "verein": "FCB",
+     "mw": 40.1
+    },
+    {
+     "runde": "R2",
+     "spieler": "Raum",
+     "verein": "RBL",
+     "mw": 33.5
+    },
+    {
+     "runde": "R3",
+     "spieler": "Scherhant",
+     "verein": "SCF",
+     "mw": 16.6
+    },
+    {
+     "runde": "HG",
+     "spieler": "Kübler",
+     "verein": "SCF",
+     "mw": 1.3
+    }
+   ]
+  },
+  {
+   "name": "Simon",
+   "zusatz": "Punktelieferanten, 90,4 Mio.",
+   "id": "1309746",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Schick",
+     "verein": "B04",
+     "mw": 36.1
+    },
+    {
+     "runde": "R2",
+     "spieler": "Upamecano",
+     "verein": "FCB",
+     "mw": 35
+    },
+    {
+     "runde": "R3",
+     "spieler": "Kade",
+     "verein": "FCA",
+     "mw": 17.5
+    },
+    {
+     "runde": "HG",
+     "spieler": "Assignon",
+     "verein": "VFB",
+     "mw": 1.9
+    }
+   ]
+  },
+  {
+   "name": "Datitato",
+   "zusatz": "71,9 Mio. €",
+   "id": "44309",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Rieder",
+     "verein": "FCA",
+     "mw": 27.3
+    },
+    {
+     "runde": "R2",
+     "spieler": "Asllani",
+     "verein": "TSG",
+     "mw": 18
+    },
+    {
+     "runde": "R3",
+     "spieler": "Uzun",
+     "verein": "SGE",
+     "mw": 24.8
+    },
+    {
+     "runde": "HG",
+     "spieler": "Sirch",
+     "verein": "ELV",
+     "mw": 1.8
+    }
+   ]
+  },
+  {
+   "name": "Melo",
+   "zusatz": "Punktelieferanten, 60,8 Mio.",
+   "id": "1375901",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Schlotterbeck",
+     "verein": "BVB",
+     "mw": 33.8
+    },
+    {
+     "runde": "R2",
+     "spieler": "Diaby",
+     "verein": "B04",
+     "mw": 20.3
+    },
+    {
+     "runde": "R3",
+     "spieler": "Saibari",
+     "verein": "FCB",
+     "mw": 5.4
+    },
+    {
+     "runde": "HG",
+     "spieler": "Becker",
+     "verein": "S04",
+     "mw": 1.3
+    }
+   ]
+  },
+  {
+   "name": "Patrick Niessen",
+   "zusatz": "43,2 Mio. €",
+   "id": "2153833",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Veerman",
+     "verein": "BVB",
+     "mw": 21.6
+    },
+    {
+     "runde": "R2",
+     "spieler": "Gnabry",
+     "verein": "FCB",
+     "mw": 12.2
+    },
+    {
+     "runde": "R3",
+     "spieler": "Hložek",
+     "verein": "TSG",
+     "mw": 8.5
+    },
+    {
+     "runde": "HG",
+     "spieler": "Ouédraogo",
+     "verein": "RBL",
+     "mw": 0.9
+    }
+   ]
+  },
+  {
+   "name": "Ullinator",
+   "zusatz": "74,5 Mio. €",
+   "id": "1214929",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Gutiérrez",
+     "verein": "B04",
+     "mw": 30.4
+    },
+    {
+     "runde": "R2",
+     "spieler": "Moreira",
+     "verein": "B04",
+     "mw": 21.8
+    },
+    {
+     "runde": "R3",
+     "spieler": "Davies",
+     "verein": "FCB",
+     "mw": 21
+    },
+    {
+     "runde": "HG",
+     "spieler": "Eichhorn",
+     "verein": "B04",
+     "mw": 1.3
+    }
+   ]
+  },
+  {
+   "name": "Muri",
+   "zusatz": "Laufen lassen, 75,8 Mio.",
+   "id": "679772",
+   "picks": [
+    {
+     "runde": "R1",
+     "spieler": "Gruda",
+     "verein": "RBL",
+     "mw": 26.7
+    },
+    {
+     "runde": "R2",
+     "spieler": "Nmecha",
+     "verein": "BVB",
+     "mw": 33.4
+    },
+    {
+     "runde": "R3",
+     "spieler": "Daghim",
+     "verein": "TSG",
+     "mw": 13.9
+    },
+    {
+     "runde": "HG",
+     "spieler": "Stage",
+     "verein": "SVW",
+     "mw": 1.7
+    }
+   ]
+  }
+ ]
+}

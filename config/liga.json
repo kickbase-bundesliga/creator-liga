@@ -1,0 +1,44 @@
+{
+  "name": "Kickbase Creator Liga",
+  "liga_id": 2480432,
+  "zugang": "privat",
+  "wettbewerb": 1,
+  "saison": "26/27 Rückrunde",
+  "spieltage": {
+    "von": 15,
+    "bis": 34,
+    "_hinweis": "Rückrunde 26/27: ST 15 (ab 08.01.2027) bis ST 34"
+  },
+  "admin_ids": [],
+  "regeln": {
+    "budget": "160 Mio.",
+    "kader": 16,
+    "max_je_verein": 3,
+    "draft_runden": 3,
+    "hidden_gem": "1 Runde, Spieler bis 2 Mio., kostet 0 €, darf nicht verkauft werden",
+    "underpay": false,
+    "boni": false
+  },
+  "abgabe": {
+    "_hinweis": "Nur aufgestellte Spieler. 1000+ Punkte am Spieltag -> einen der Top 3 abgeben. Steht der Hidden Gem unter den Top 3 der Aufstellung, darf einer der Top 4 abgegeben werden (der Hidden Gem selbst nie). Gleichstand an der Grenze -> alle punktgleichen zaehlen dazu.",
+    "ab": 1000,
+    "top": 3,
+    "top_mit_hidden_gem": 4,
+    "nur_an_markt": true,
+    "frist": {
+      "tage_nach_letztem_spiel": 2,
+      "uhr": "22:00",
+      "_hinweis": "22 Uhr am Tag nach dem Spieltagsabschluss (Abrechnung am Tag nach dem letzten Spiel) - im Regelfall Dienstag 22 Uhr"
+    },
+    "strafe": {
+      "art": "zusatzverkauf",
+      "_regel": "Wie SGLDE: nach der Frist muss je angefangenem Tag zusaetzlich ein Spieler aus der aufgestellten Elf an den Markt."
+    },
+    "keine_abgabe_st": []
+  },
+  "ausnahmen": [],
+  "korrekturen": [],
+  "transfers_ab": "2026-12-21",
+  "_transfers_ab_hinweis": "Draft der Rueckrunde nach ST 14 (20.12.2026); aeltere Transfers (Hinrunde) ignorieren",
+  "draft_datei": "config/draft.json"
+}
