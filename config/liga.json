@@ -31,8 +31,8 @@
       "_hinweis": "22 Uhr am Tag nach dem Spieltagsabschluss (Abrechnung am Tag nach dem letzten Spiel) - im Regelfall Dienstag 22 Uhr"
     },
     "strafe": {
-      "art": "zusatzverkauf",
-      "_regel": "Wie SGLDE: nach der Frist muss je angefangenem Tag zusaetzlich ein Spieler aus der aufgestellten Elf an den Markt."
+      "art": "keine",
+      "_regel": "Keine fest geregelte Strafe bei Verspaetung - wird nur als verspaetet/ueberfaellig markiert."
     },
     "keine_abgabe_st": []
   },

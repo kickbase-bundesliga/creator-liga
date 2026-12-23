@@ -367,7 +367,7 @@ def auswerten(jetzt=None):
             strafe = 0
             if bezug > frist:
                 strafe = int((bezug - frist).total_seconds() // 86400) + 1
-            if ausnahme:
+            if ausnahme or cfg["abgabe"].get("strafe", {}).get("art") != "zusatzverkauf":
                 strafe = 0
             if ausnahme:
                 status = "ausnahme"
