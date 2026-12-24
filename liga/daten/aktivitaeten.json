@@ -8210,5 +8210,117 @@
   },
   "dt": "2026-12-24T11:44:39Z",
   "t": 3
+ },
+ "13781808206": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "11666",
+   "pim": "content/file/7add439bbfdf4921bf609edc2ed32e8e.png",
+   "pn": "Kinzig",
+   "t": 1,
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg",
+   "trp": 500005
+  },
+  "dt": "2026-12-24T18:56:10Z",
+  "t": 15
+ },
+ "13781944187": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "13431",
+   "pim": "content/file/c6ff39d185b14c30a66421c5c78c245e.png",
+   "pn": "Siebeking",
+   "t": 1,
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg",
+   "trp": 500555
+  },
+  "dt": "2026-12-24T19:18:23Z",
+  "t": 15
+ },
+ "13781989694": {
+  "data": {
+   "fn": "Lukas",
+   "iposl": false,
+   "ln": "Pinckert",
+   "mv": 12115884,
+   "pi": "6148",
+   "pim": "content/file/4f8f4bead9d74021b33b2641418a1631.png",
+   "tid": "77",
+   "tim": "content/file/0316d4ec54e94ae4afac4ba34fcec8de.svg"
+  },
+  "dt": "2026-12-24T19:26:59Z",
+  "t": 3
+ },
+ "13782340049": {
+  "data": {
+   "fn": "Marius",
+   "iposl": false,
+   "ln": "Funk",
+   "mv": 500000,
+   "pi": "2445",
+   "pim": "content/file/0e9c65b96cb040e5bd1a1d2127c167c9.png",
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg"
+  },
+  "dt": "2026-12-24T20:35:58Z",
+  "t": 3
+ },
+ "13782704783": {
+  "data": {
+   "byr": "Patrick Nießen",
+   "pi": "16378",
+   "pim": "content/file/f4e89a3523cb47e09c5be6702baec885.png",
+   "pn": "Karetsas",
+   "t": 1,
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg",
+   "trp": 16316000
+  },
+  "dt": "2026-12-24T21:35:52Z",
+  "t": 15
+ },
+ "13782759518": {
+  "data": {
+   "fn": "Kacper",
+   "iposl": false,
+   "ln": "Potulski",
+   "mv": 3478150,
+   "pi": "11665",
+   "pim": "content/file/b1ee33c0ce864060a4d44adf70936760.png",
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg"
+  },
+  "dt": "2026-12-24T21:44:04Z",
+  "t": 3
+ },
+ "13782881465": {
+  "data": {
+   "byr": "Kickbase Kis",
+   "pi": "17288",
+   "pim": "content/file/39bc95cafae342a39102643ad8b6cf9d.png",
+   "pn": "Regeer",
+   "t": 1,
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg",
+   "trp": 13122212
+  },
+  "dt": "2026-12-24T22:05:11Z",
+  "t": 15
+ },
+ "13783073981": {
+  "data": {
+   "byr": "DoppelZehn_Felix",
+   "pi": "9600",
+   "pim": "content/file/c677b3706079488a8ee0283db8fdd970.png",
+   "pn": "Schlager",
+   "t": 1,
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg",
+   "trp": 512999
+  },
+  "dt": "2026-12-24T22:42:35Z",
+  "t": 15
  }
 }
