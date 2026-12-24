@@ -7962,5 +7962,253 @@
   },
   "dt": "2026-12-23T22:40:58Z",
   "t": 3
+ },
+ "13775244995": {
+  "data": {
+   "bn": 30000,
+   "day": 80
+  },
+  "dt": "2026-12-23T23:07:49Z",
+  "t": 22
+ },
+ "13775538383": {
+  "data": {
+   "byr": "Kickbase Kis",
+   "pi": "12262",
+   "pim": "content/file/0635ef3343fb4b138fd946cc4a199637.png",
+   "pn": "Millgramm",
+   "t": 1,
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg",
+   "trp": 506669
+  },
+  "dt": "2026-12-23T23:43:12Z",
+  "t": 15
+ },
+ "13775587802": {
+  "data": {
+   "fn": "Johannes Simon",
+   "iposl": false,
+   "ln": "Siebeking",
+   "mv": 500000,
+   "pi": "13431",
+   "pim": "content/file/c6ff39d185b14c30a66421c5c78c245e.png",
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg"
+  },
+  "dt": "2026-12-23T23:50:05Z",
+  "t": 3
+ },
+ "13775965391": {
+  "data": {
+   "fn": "Soufiane",
+   "iposl": false,
+   "ln": "El-Faouzi",
+   "mv": 7183609,
+   "pi": "2967",
+   "pim": "content/file/08eca83815c745e1b44ccab6f89b6778.png",
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg"
+  },
+  "dt": "2026-12-24T00:52:11Z",
+  "t": 3
+ },
+ "13776701012": {
+  "data": {
+   "byr": "96.momente",
+   "pi": "1225",
+   "pim": "content/file/d257ae98474e45c4ad7082fbe5adde82.png",
+   "pn": "Zingerle",
+   "t": 1,
+   "tid": "43",
+   "tim": "content/file/29ceb88867954b548ca9e27d39d050c2.svg",
+   "trp": 900000
+  },
+  "dt": "2026-12-24T03:18:08Z",
+  "t": 15
+ },
+ "13776911522": {
+  "data": {
+   "fn": "Christian",
+   "iposl": false,
+   "ln": "Günter",
+   "mv": 505216,
+   "pi": "89",
+   "pim": "content/file/6cf382255517427e83824869e5a182d9.png",
+   "prurl": "pool/players/89.jpg",
+   "tid": "5",
+   "tim": "content/file/6c1a9f14b668493283f966834891aa70.svg"
+  },
+  "dt": "2026-12-24T04:02:56Z",
+  "t": 3
+ },
+ "13776962129": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "9698",
+   "pim": "content/file/2aaeda6f5123438e95f1958a10ce0058.png",
+   "pn": "Fábio Silva",
+   "t": 1,
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg",
+   "trp": 17001717
+  },
+  "dt": "2026-12-24T04:13:17Z",
+  "t": 15
+ },
+ "13776986855": {
+  "data": {
+   "byr": "Patrick Nießen",
+   "pi": "15376",
+   "pim": "content/file/a7416c976f85479b8ca67947eda7ef58.png",
+   "pn": "Estève",
+   "t": 1,
+   "tid": "43",
+   "tim": "content/file/29ceb88867954b548ca9e27d39d050c2.svg",
+   "trp": 4040404
+  },
+  "dt": "2026-12-24T04:18:51Z",
+  "t": 15
+ },
+ "13777201895": {
+  "data": {
+   "byr": "Muri | Laufen Lassen",
+   "pi": "7723",
+   "pim": "content/file/b9dfbb26ed9347b9a1585f29718c9d76.png",
+   "pn": "Querfeld",
+   "t": 1,
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg",
+   "trp": 11712089
+  },
+  "dt": "2026-12-24T05:03:52Z",
+  "t": 15
+ },
+ "13777241036": {
+  "data": {
+   "fn": "Hennes",
+   "iposl": false,
+   "ln": "Behrens",
+   "mv": 14453121,
+   "pi": "10049",
+   "pim": "content/file/18dac711dedc44698522f7c499401190.png",
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg"
+  },
+  "dt": "2026-12-24T05:12:10Z",
+  "t": 3
+ },
+ "13777562531": {
+  "data": {
+   "fn": "Raphael",
+   "iposl": false,
+   "ln": "Onyedika",
+   "mv": 10824095,
+   "pi": "16369",
+   "pim": "content/file/4413ed18fac54a58a6e94d858ea72074.png",
+   "tid": "4",
+   "tim": "content/file/422de82bee3b47eb898699d6d27095ba.svg"
+  },
+  "dt": "2026-12-24T06:14:08Z",
+  "t": 3
+ },
+ "13777917797": {
+  "data": {
+   "byr": "Melo | Punktelieferanten ",
+   "pi": "1333",
+   "pim": "content/file/91ea3cbf0389453ca1c0add22d52e089.png",
+   "pn": "Klostermann",
+   "t": 1,
+   "tid": "43",
+   "tim": "content/file/29ceb88867954b548ca9e27d39d050c2.svg",
+   "trp": 555008
+  },
+  "dt": "2026-12-24T07:15:43Z",
+  "t": 15
+ },
+ "13777934408": {
+  "data": {
+   "fn": "Florian",
+   "iposl": false,
+   "ln": "Le Joncour",
+   "mv": 724345,
+   "pi": "7514",
+   "pim": "content/file/bd59eb88ca624feda29aaaea681b7e05.png",
+   "tid": "77",
+   "tim": "content/file/0316d4ec54e94ae4afac4ba34fcec8de.svg"
+  },
+  "dt": "2026-12-24T07:18:05Z",
+  "t": 3
+ },
+ "13778372045": {
+  "data": {
+   "fn": "Robert",
+   "iposl": false,
+   "ln": "Skov",
+   "mv": 500000,
+   "pi": "2717",
+   "pim": "content/file/ebae4e5c0fec43ebaed2b2aae064a346.png",
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg"
+  },
+  "dt": "2026-12-24T08:26:02Z",
+  "t": 3
+ },
+ "13778774741": {
+  "data": {
+   "fn": "Emre",
+   "iposl": false,
+   "ln": "Can",
+   "mv": 872924,
+   "pi": "54",
+   "pim": "content/file/fe3cc9ba92274b29890b3d2888584906.png",
+   "prurl": "pool/players/54.jpg",
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg"
+  },
+  "dt": "2026-12-24T09:29:52Z",
+  "t": 3
+ },
+ "13779163043": {
+  "data": {
+   "fn": "Deniz",
+   "iposl": true,
+   "ln": "Zeitler",
+   "mv": 1445288,
+   "pi": "9283",
+   "pim": "content/file/cde6a72f67e043e0b1b56ac70e3f9c19.png",
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg"
+  },
+  "dt": "2026-12-24T10:34:44Z",
+  "t": 3
+ },
+ "13779179129": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "11958",
+   "pim": "content/file/4df59c76b9024563892682f996043056.png",
+   "pn": "Castro-Montes",
+   "t": 1,
+   "tid": "28",
+   "tim": "content/file/dca70c4089fd4623932b245c0e81eaba.svg",
+   "trp": 2233446
+  },
+  "dt": "2026-12-24T10:37:11Z",
+  "t": 15
+ },
+ "13779570983": {
+  "data": {
+   "fn": "Joane",
+   "iposl": false,
+   "ln": "Gadou",
+   "mv": 26626551,
+   "pi": "15211",
+   "pim": "content/file/48c386df17604a3cbfeaffff6bdffae7.png",
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg"
+  },
+  "dt": "2026-12-24T11:44:39Z",
+  "t": 3
  }
 }
