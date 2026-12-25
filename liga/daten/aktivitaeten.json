@@ -8322,5 +8322,285 @@
   },
   "dt": "2026-12-24T22:42:35Z",
   "t": 15
+ },
+ "13783095083": {
+  "data": {
+   "fn": "Steffen",
+   "iposl": false,
+   "ln": "Tigges",
+   "mv": 4479132,
+   "pi": "2749",
+   "pim": "content/file/10d7abeb491e42818537662e1ceba8d1.png",
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg"
+  },
+  "dt": "2026-12-24T22:46:55Z",
+  "t": 3
+ },
+ "13783676786": {
+  "data": {
+   "fn": "Malik",
+   "iposl": false,
+   "ln": "Pimpong",
+   "mv": 1538927,
+   "pi": "14920",
+   "pim": "content/file/0800fc3bf36841cbb6450f1a83cf8ee3.png",
+   "tid": "4",
+   "tim": "content/file/422de82bee3b47eb898699d6d27095ba.svg"
+  },
+  "dt": "2026-12-24T23:56:49Z",
+  "t": 3
+ },
+ "13784786969": {
+  "data": {
+   "byr": "Kickbase Kis",
+   "pi": "7745",
+   "pim": "content/file/83abc32cc8dd4513a67e67d16aa3b7e4.png",
+   "pn": "Coufal",
+   "t": 1,
+   "tid": "14",
+   "tim": "content/file/5212904732a04199aab426e44067347c.svg",
+   "trp": 26112365
+  },
+  "dt": "2026-12-25T03:22:25Z",
+  "t": 15
+ },
+ "13785052667": {
+  "data": {
+   "fn": "Yannik",
+   "iposl": false,
+   "ln": "Keitel",
+   "mv": 4922894,
+   "pi": "2764",
+   "pim": "content/file/4f4bc9f6569e49588aa7dd39288b614f.png",
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg"
+  },
+  "dt": "2026-12-25T04:19:39Z",
+  "t": 3
+ },
+ "13785385943": {
+  "data": {
+   "byr": "1. FC Torschuss (Lorenz)",
+   "pi": "7350",
+   "pim": "content/file/d876e417d53e4983b76765c28cb2825d.png",
+   "pn": "Stange",
+   "t": 1,
+   "tid": "6",
+   "tim": "content/file/c9b7d8772f324f9badeb285af4c5810a.svg",
+   "trp": 2001239
+  },
+  "dt": "2026-12-25T05:31:53Z",
+  "t": 15
+ },
+ "13785488804": {
+  "data": {
+   "byr": "Patrick Nießen",
+   "pi": "2717",
+   "pim": "content/file/ebae4e5c0fec43ebaed2b2aae064a346.png",
+   "pn": "Skov",
+   "t": 1,
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg",
+   "trp": 512500
+  },
+  "dt": "2026-12-25T05:53:38Z",
+  "t": 15
+ },
+ "13785524054": {
+  "data": {
+   "byr": "Patrick Nießen",
+   "pi": "1889",
+   "pim": "content/file/7b147e15dd4b4df4bddb50f00fa8ce4e.png",
+   "pn": "Jatta",
+   "t": 1,
+   "tid": "6",
+   "tim": "content/file/c9b7d8772f324f9badeb285af4c5810a.svg",
+   "trp": 518000
+  },
+  "dt": "2026-12-25T06:00:43Z",
+  "t": 15
+ },
+ "13785549440": {
+  "data": {
+   "byr": "Simon | Punktelieferanten",
+   "pi": "9283",
+   "pim": "content/file/cde6a72f67e043e0b1b56ac70e3f9c19.png",
+   "pn": "Zeitler",
+   "t": 1,
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg",
+   "trp": 2819999
+  },
+  "dt": "2026-12-25T06:06:16Z",
+  "t": 15
+ },
+ "13785658727": {
+  "data": {
+   "fn": "Justin",
+   "iposl": false,
+   "ln": "Diehl",
+   "mv": 500000,
+   "pi": "4589",
+   "pim": "content/file/30199653f3bb49e4893c86fb81d21361.png",
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg"
+  },
+  "dt": "2026-12-25T06:27:46Z",
+  "t": 3
+ },
+ "13785843680": {
+  "data": {
+   "byr": "1. FC Torschuss (Lorenz)",
+   "pi": "3307",
+   "pim": "content/file/428a68b3510c4b3ba91bef10ecd9fff2.png",
+   "pn": "Bachmann",
+   "t": 1,
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg",
+   "trp": 2111199
+  },
+  "dt": "2026-12-25T07:02:21Z",
+  "t": 15
+ },
+ "13785860738": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "2015",
+   "pim": "content/file/0d9820e6e0904252b629770883bf6ed2.png",
+   "pn": "Obermair",
+   "t": 1,
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg",
+   "trp": 11111177
+  },
+  "dt": "2026-12-25T07:05:23Z",
+  "t": 15
+ },
+ "13785956210": {
+  "data": {
+   "byr": "datitato",
+   "pi": "60",
+   "pim": "content/file/fc6cb9d67771484baa8cd7547280f6cd.png",
+   "pn": "Kohr",
+   "t": 1,
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg",
+   "trp": 3286666
+  },
+  "dt": "2026-12-25T07:22:03Z",
+  "t": 15
+ },
+ "13786041416": {
+  "data": {
+   "fn": "David",
+   "iposl": false,
+   "ln": "Møller Wolfe",
+   "mv": 6213935,
+   "pi": "14425",
+   "pim": "content/file/ffc4a3b9d7b24a06859c822683f1cc27.png",
+   "tid": "6",
+   "tim": "content/file/c9b7d8772f324f9badeb285af4c5810a.svg"
+  },
+  "dt": "2026-12-25T07:36:46Z",
+  "t": 3
+ },
+ "13786435514": {
+  "data": {
+   "fn": "Kauã",
+   "iposl": false,
+   "ln": "Prates",
+   "mv": 500000,
+   "pi": "14899",
+   "pim": "content/file/3c7f16c226b44240b9d55d65798e5f29.png",
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg"
+  },
+  "dt": "2026-12-25T08:39:32Z",
+  "t": 3
+ },
+ "13786622042": {
+  "data": {
+   "byr": "1. FC Torschuss (Lorenz)",
+   "pi": "2445",
+   "pim": "content/file/0e9c65b96cb040e5bd1a1d2127c167c9.png",
+   "pn": "Funk",
+   "t": 1,
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg",
+   "trp": 500018
+  },
+  "dt": "2026-12-25T09:09:06Z",
+  "t": 15
+ },
+ "13786820276": {
+  "data": {
+   "fn": "",
+   "iposl": false,
+   "ln": "Chuki",
+   "mv": 9885753,
+   "pi": "8166",
+   "pim": "content/file/480d2ef5bfd94f57a5db7545d63b0828.png",
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg"
+  },
+  "dt": "2026-12-25T09:41:16Z",
+  "t": 3
+ },
+ "13787200478": {
+  "data": {
+   "fn": "Marcel",
+   "iposl": false,
+   "ln": "Hoffmeier",
+   "mv": 500000,
+   "pi": "3492",
+   "pim": "content/file/b4ad73b6a3334bf8a2efdbe5b1d7e19c.png",
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg"
+  },
+  "dt": "2026-12-25T10:43:04Z",
+  "t": 3
+ },
+ "13787205563": {
+  "data": {
+   "byr": "Umut_Doppel10",
+   "pi": "10049",
+   "pim": "content/file/18dac711dedc44698522f7c499401190.png",
+   "pn": "Behrens",
+   "t": 1,
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg",
+   "trp": 14689999
+  },
+  "dt": "2026-12-25T10:43:36Z",
+  "t": 15
+ },
+ "13787585345": {
+  "data": {
+   "fn": "Dariusz",
+   "iposl": false,
+   "ln": "Stalmach",
+   "mv": 500000,
+   "pi": "10131",
+   "pim": "content/file/24197523c05b4e17ac6e922264265d37.png",
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg"
+  },
+  "dt": "2026-12-25T11:47:54Z",
+  "t": 3
+ },
+ "13787932736": {
+  "data": {
+   "fn": "Mattes",
+   "iposl": false,
+   "ln": "Hansen",
+   "mv": 8252553,
+   "pi": "6292",
+   "pim": "content/file/c747e1ad35ed44f4afbc5de1075d8bf1.png",
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg"
+  },
+  "dt": "2026-12-25T12:49:42Z",
+  "t": 3
  }
 }
