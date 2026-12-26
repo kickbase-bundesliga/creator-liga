@@ -9085,5 +9085,246 @@
   },
   "dt": "2026-12-26T12:48:38Z",
   "t": 3
+ },
+ "13796172929": {
+  "data": {
+   "byr": "Melo | Punktelieferanten ",
+   "pi": "12285",
+   "pim": "content/file/02ec19133f8a43768226917be968f9f8.png",
+   "pn": "Arrhov",
+   "t": 1,
+   "tid": "4",
+   "tim": "content/file/422de82bee3b47eb898699d6d27095ba.svg",
+   "trp": 506000
+  },
+  "dt": "2026-12-26T13:33:15Z",
+  "t": 15
+ },
+ "13796179118": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "2195",
+   "pim": "content/file/78075846ec2d4f2eaeef6be38fdb6681.png",
+   "pn": "Dahmen",
+   "t": 1,
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg",
+   "trp": 17017171
+  },
+  "dt": "2026-12-26T13:34:46Z",
+  "t": 15
+ },
+ "13796245253": {
+  "data": {
+   "pi": "13431",
+   "pim": "content/file/c6ff39d185b14c30a66421c5c78c245e.png",
+   "pn": "Siebeking",
+   "slr": "Kickbasekobold ",
+   "t": 2,
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg",
+   "trp": 500000
+  },
+  "dt": "2026-12-26T13:47:19Z",
+  "t": 15
+ },
+ "13796300678": {
+  "data": {
+   "fn": "Wael",
+   "iposl": true,
+   "ln": "Mohya",
+   "mv": 15057505,
+   "pi": "11748",
+   "pim": "content/file/4fc954ae0ffd4f5ab6d58a98b51cccd9.png",
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg"
+  },
+  "dt": "2026-12-26T13:57:33Z",
+  "t": 3
+ },
+ "13796631404": {
+  "data": {
+   "fn": "Anthony",
+   "iposl": false,
+   "ln": "Caci",
+   "mv": 20183250,
+   "pi": "3470",
+   "pim": "content/file/5bb349b2622049a7aa73a59edcec1781.png",
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg"
+  },
+  "dt": "2026-12-26T15:00:23Z",
+  "t": 3
+ },
+ "13796866064": {
+  "data": {
+   "byr": "96.momente",
+   "pi": "72",
+   "pim": "content/file/98ea8901b970421b88f6a41a3137142f.png",
+   "pn": "Flekken",
+   "t": 1,
+   "tid": "7",
+   "tim": "content/file/e06a055a6eaf4fd7bebfadb35037f957.svg",
+   "trp": 14400000
+  },
+  "dt": "2026-12-26T15:45:10Z",
+  "t": 15
+ },
+ "13796970317": {
+  "data": {
+   "fn": "Marius",
+   "iposl": false,
+   "ln": "Wolf",
+   "mv": 11366473,
+   "pi": "1809",
+   "pim": "content/file/a1f80afaec424464a483185498e81a2e.png",
+   "prurl": "pool/players/1809.jpg",
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg"
+  },
+  "dt": "2026-12-26T16:05:18Z",
+  "t": 3
+ },
+ "13797051581": {
+  "data": {
+   "byr": "1. FC Torschuss (Lorenz)",
+   "pi": "2749",
+   "pim": "content/file/10d7abeb491e42818537662e1ceba8d1.png",
+   "pn": "Tigges",
+   "t": 1,
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg",
+   "trp": 5222999
+  },
+  "dt": "2026-12-26T16:21:02Z",
+  "t": 15
+ },
+ "13797332402": {
+  "data": {
+   "fn": "Ko",
+   "iposl": false,
+   "ln": "Itakura",
+   "mv": 1595431,
+   "pi": "3129",
+   "pim": "content/file/4b21780a283045729069fef7f989f200.png",
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg"
+  },
+  "dt": "2026-12-26T17:15:19Z",
+  "t": 3
+ },
+ "13797579236": {
+  "data": {
+   "byr": "Simon | Punktelieferanten",
+   "pi": "493",
+   "pim": "content/file/90d8bfeb702e4fc9a12b70e61d1cada3.png",
+   "pn": "Gregoritsch",
+   "t": 1,
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg",
+   "trp": 22000009
+  },
+  "dt": "2026-12-26T18:03:08Z",
+  "t": 15
+ },
+ "13797653339": {
+  "data": {
+   "fn": "Felix",
+   "iposl": false,
+   "ln": "Uduokhai",
+   "mv": 1853298,
+   "pi": "2065",
+   "pim": "content/file/e407afb596ac48f2bab3f2f63a37f2c2.png",
+   "prurl": "pool/players/2065.jpg",
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg"
+  },
+  "dt": "2026-12-26T18:18:13Z",
+  "t": 3
+ },
+ "13797750152": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "10131",
+   "pim": "content/file/24197523c05b4e17ac6e922264265d37.png",
+   "pn": "Stalmach",
+   "t": 1,
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg",
+   "trp": 607013
+  },
+  "dt": "2026-12-26T18:35:29Z",
+  "t": 15
+ },
+ "13797951803": {
+  "data": {
+   "byr": "KickbaseNerd",
+   "pi": "2862",
+   "pim": "content/file/ad8bc053a8ed437ebdea5338d1652aad.png",
+   "pn": "Castrop",
+   "t": 1,
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg",
+   "trp": 7102222
+  },
+  "dt": "2026-12-26T19:10:22Z",
+  "t": 15
+ },
+ "13798014722": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "17179",
+   "pim": "content/file/ab4510d59bd1409b92acd6f3c8755c34.png",
+   "pn": "Nakuzola",
+   "t": 1,
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg",
+   "trp": 2699999
+  },
+  "dt": "2026-12-26T19:21:29Z",
+  "t": 15
+ },
+ "13798031711": {
+  "data": {
+   "fn": "Raif",
+   "iposl": false,
+   "ln": "Adam",
+   "mv": 828690,
+   "pi": "12317",
+   "pim": "content/file/47b81129a6b9411b92255354f3e36834.png",
+   "tid": "77",
+   "tim": "content/file/0316d4ec54e94ae4afac4ba34fcec8de.svg"
+  },
+  "dt": "2026-12-26T19:24:10Z",
+  "t": 3
+ },
+ "13798423076": {
+  "data": {
+   "fn": "Janis",
+   "iposl": false,
+   "ln": "Blaswich",
+   "mv": 500000,
+   "pi": "4",
+   "pim": "content/file/d17035064d4a480484cb35d2dab54e46.png",
+   "prurl": "pool/players/4.jpg",
+   "tid": "7",
+   "tim": "content/file/e06a055a6eaf4fd7bebfadb35037f957.svg"
+  },
+  "dt": "2026-12-26T20:27:16Z",
+  "t": 3
+ },
+ "13798814069": {
+  "data": {
+   "fn": "Montrell",
+   "iposl": false,
+   "ln": "Culbreath",
+   "mv": 622137,
+   "pi": "11756",
+   "pim": "content/file/43c4c26e99f3442ab58db3d049e5f1ae.png",
+   "tid": "7",
+   "tim": "content/file/e06a055a6eaf4fd7bebfadb35037f957.svg"
+  },
+  "dt": "2026-12-26T21:34:16Z",
+  "t": 3
  }
 }
