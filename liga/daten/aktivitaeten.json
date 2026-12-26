@@ -8809,5 +8809,281 @@
   },
   "dt": "2026-12-25T21:32:42Z",
   "t": 3
+ },
+ "13791324815": {
+  "data": {
+   "byr": "1. FC Torschuss (Lorenz)",
+   "pi": "14920",
+   "pim": "content/file/0800fc3bf36841cbb6450f1a83cf8ee3.png",
+   "pn": "Pimpong",
+   "t": 1,
+   "tid": "4",
+   "tim": "content/file/422de82bee3b47eb898699d6d27095ba.svg",
+   "trp": 3600399
+  },
+  "dt": "2026-12-25T23:15:20Z",
+  "t": 15
+ },
+ "13791492047": {
+  "data": {
+   "fn": "Rael-Tshimbela",
+   "iposl": false,
+   "ln": "Nakuzola",
+   "mv": 832211,
+   "pi": "17179",
+   "pim": "content/file/ab4510d59bd1409b92acd6f3c8755c34.png",
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg"
+  },
+  "dt": "2026-12-25T23:35:18Z",
+  "t": 3
+ },
+ "13791978362": {
+  "data": {
+   "byr": "Ullinator",
+   "pi": "15211",
+   "pim": "content/file/48c386df17604a3cbfeaffff6bdffae7.png",
+   "pn": "Gadou",
+   "t": 1,
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg",
+   "trp": 27100000
+  },
+  "dt": "2026-12-26T00:49:49Z",
+  "t": 15
+ },
+ "13792323098": {
+  "data": {
+   "fn": "Mark",
+   "iposl": false,
+   "ln": "Flekken",
+   "mv": 11179188,
+   "pi": "72",
+   "pim": "content/file/98ea8901b970421b88f6a41a3137142f.png",
+   "prurl": "pool/players/72.jpg",
+   "tid": "7",
+   "tim": "content/file/e06a055a6eaf4fd7bebfadb35037f957.svg"
+  },
+  "dt": "2026-12-26T01:53:02Z",
+  "t": 3
+ },
+ "13792957310": {
+  "data": {
+   "byr": "Patrick Nießen",
+   "pi": "8166",
+   "pim": "content/file/480d2ef5bfd94f57a5db7545d63b0828.png",
+   "pn": "Chuki",
+   "t": 1,
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg",
+   "trp": 12352050
+  },
+  "dt": "2026-12-26T04:04:46Z",
+  "t": 15
+ },
+ "13793043002": {
+  "data": {
+   "byr": "1. FC Torschuss (Lorenz)",
+   "pi": "3492",
+   "pim": "content/file/b4ad73b6a3334bf8a2efdbe5b1d7e19c.png",
+   "pn": "Hoffmeier",
+   "t": 1,
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg",
+   "trp": 500009
+  },
+  "dt": "2026-12-26T04:23:28Z",
+  "t": 15
+ },
+ "13793254892": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "14899",
+   "pim": "content/file/3c7f16c226b44240b9d55d65798e5f29.png",
+   "pn": "Prates",
+   "t": 1,
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg",
+   "trp": 500505
+  },
+  "dt": "2026-12-26T05:09:00Z",
+  "t": 15
+ },
+ "13793256854": {
+  "data": {
+   "fn": "Frank",
+   "iposl": false,
+   "ln": "Lehmann",
+   "mv": 500000,
+   "pi": "6149",
+   "pim": "content/file/d396d4eb04c8406a99e09a3ad8cbd7d5.png",
+   "tid": "77",
+   "tim": "content/file/0316d4ec54e94ae4afac4ba34fcec8de.svg"
+  },
+  "dt": "2026-12-26T05:09:33Z",
+  "t": 3
+ },
+ "13793572745": {
+  "data": {
+   "fn": "Joseph",
+   "iposl": false,
+   "ln": "Scally",
+   "mv": 9447522,
+   "pi": "2941",
+   "pim": "content/file/d6ec0ce09dc940e7ae1e339aba844c03.png",
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg"
+  },
+  "dt": "2026-12-26T06:14:37Z",
+  "t": 3
+ },
+ "13793591633": {
+  "data": {
+   "byr": "Melo | Punktelieferanten ",
+   "pi": "6148",
+   "pim": "content/file/4f8f4bead9d74021b33b2641418a1631.png",
+   "pn": "Pinckert",
+   "t": 1,
+   "tid": "77",
+   "tim": "content/file/0316d4ec54e94ae4afac4ba34fcec8de.svg",
+   "trp": 13850000
+  },
+  "dt": "2026-12-26T06:18:15Z",
+  "t": 15
+ },
+ "13793688188": {
+  "data": {
+   "byr": "KickbaseNerd",
+   "pi": "7514",
+   "pim": "content/file/bd59eb88ca624feda29aaaea681b7e05.png",
+   "pn": "Le Joncour",
+   "t": 1,
+   "tid": "77",
+   "tim": "content/file/0316d4ec54e94ae4afac4ba34fcec8de.svg",
+   "trp": 505052
+  },
+  "dt": "2026-12-26T06:36:26Z",
+  "t": 15
+ },
+ "13793879393": {
+  "data": {
+   "byr": "Kickbase Kis",
+   "pi": "4589",
+   "pim": "content/file/30199653f3bb49e4893c86fb81d21361.png",
+   "pn": "Diehl",
+   "t": 1,
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg",
+   "trp": 505555
+  },
+  "dt": "2026-12-26T07:10:49Z",
+  "t": 15
+ },
+ "13793960879": {
+  "data": {
+   "fn": "Lucas",
+   "iposl": false,
+   "ln": "Vázquez",
+   "mv": 1248353,
+   "pi": "3754",
+   "pim": "content/file/1636c5905fe44210aa3526352673cb13.png",
+   "tid": "7",
+   "tim": "content/file/e06a055a6eaf4fd7bebfadb35037f957.svg"
+  },
+  "dt": "2026-12-26T07:24:40Z",
+  "t": 3
+ },
+ "13794171812": {
+  "data": {
+   "bn": 50000,
+   "day": 82
+  },
+  "dt": "2026-12-26T07:58:37Z",
+  "t": 22
+ },
+ "13794349925": {
+  "data": {
+   "fn": "Carney",
+   "iposl": false,
+   "ln": "Chukwuemeka",
+   "mv": 6071989,
+   "pi": "10114",
+   "pim": "content/file/d823612bd32f4715b90b0c7b626973ac.png",
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg"
+  },
+  "dt": "2026-12-26T08:26:26Z",
+  "t": 3
+ },
+ "13794784571": {
+  "data": {
+   "fn": "Kevin",
+   "iposl": false,
+   "ln": "Diks",
+   "mv": 9724663,
+   "pi": "11010",
+   "pim": "content/file/2963465030854dafa3b90fbfd15f4a89.png",
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg"
+  },
+  "dt": "2026-12-26T09:33:14Z",
+  "t": 3
+ },
+ "13795187990": {
+  "data": {
+   "fn": "Martin",
+   "iposl": false,
+   "ln": "Adeline",
+   "mv": 4809323,
+   "pi": "15283",
+   "pim": "content/file/a88b98f2845e4a508b7e59e2bce5ff27.png",
+   "tid": "6",
+   "tim": "content/file/c9b7d8772f324f9badeb285af4c5810a.svg"
+  },
+  "dt": "2026-12-26T10:39:01Z",
+  "t": 3
+ },
+ "13795337828": {
+  "data": {
+   "byr": "Ullinator",
+   "pi": "2764",
+   "pim": "content/file/4f4bc9f6569e49588aa7dd39288b614f.png",
+   "pn": "Keitel",
+   "t": 1,
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg",
+   "trp": 6333339
+  },
+  "dt": "2026-12-26T11:04:10Z",
+  "t": 15
+ },
+ "13795580855": {
+  "data": {
+   "fn": "Han-Noah",
+   "iposl": false,
+   "ln": "Massengo",
+   "mv": 5509585,
+   "pi": "11556",
+   "pim": "content/file/d5c086e505984d7ba4c7e0af23d1a901.png",
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg"
+  },
+  "dt": "2026-12-26T11:45:51Z",
+  "t": 3
+ },
+ "13795929107": {
+  "data": {
+   "fn": "Finn",
+   "iposl": false,
+   "ln": "Porath",
+   "mv": 500000,
+   "pi": "1691",
+   "pim": "content/file/250d4c6c00a74d8b9604ba54ec4385fd.png",
+   "prurl": "pool/players/1691.jpg",
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg"
+  },
+  "dt": "2026-12-26T12:48:38Z",
+  "t": 3
  }
 }
