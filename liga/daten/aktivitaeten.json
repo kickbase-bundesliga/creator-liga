@@ -9326,5 +9326,274 @@
   },
   "dt": "2026-12-26T21:34:16Z",
   "t": 3
+ },
+ "13799163698": {
+  "data": {
+   "fn": "Kauã",
+   "iposl": false,
+   "ln": "Santos",
+   "mv": 1621815,
+   "pi": "7275",
+   "pim": "content/file/aa2d99e5647f41be9c144d86afcdde54.png",
+   "tid": "4",
+   "tim": "content/file/422de82bee3b47eb898699d6d27095ba.svg"
+  },
+  "dt": "2026-12-26T22:40:20Z",
+  "t": 3
+ },
+ "13799209292": {
+  "data": {
+   "byr": "Patrick Nießen",
+   "pi": "7684",
+   "pim": "content/file/32f09c0466e841d9b4a857646e36bd8c.png",
+   "pn": "Aebischer",
+   "t": 1,
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg",
+   "trp": 6669666
+  },
+  "dt": "2026-12-26T22:49:13Z",
+  "t": 15
+ },
+ "13799457527": {
+  "data": {
+   "pi": "11666",
+   "pim": "content/file/7add439bbfdf4921bf609edc2ed32e8e.png",
+   "pn": "Kinzig",
+   "slr": "Kickbasekobold ",
+   "t": 2,
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg",
+   "trp": 500000
+  },
+  "dt": "2026-12-26T23:16:28Z",
+  "t": 15
+ },
+ "13799458463": {
+  "data": {
+   "pi": "14899",
+   "pim": "content/file/3c7f16c226b44240b9d55d65798e5f29.png",
+   "pn": "Prates",
+   "slr": "Kickbasekobold ",
+   "t": 2,
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg",
+   "trp": 500000
+  },
+  "dt": "2026-12-26T23:16:35Z",
+  "t": 15
+ },
+ "13799698451": {
+  "data": {
+   "fn": "Edin",
+   "iposl": false,
+   "ln": "Džeko",
+   "mv": 500000,
+   "pi": "1012",
+   "pim": "content/file/31e382a514fb4fd0a7b6bf028b56f839.png",
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg"
+  },
+  "dt": "2026-12-26T23:45:24Z",
+  "t": 3
+ },
+ "13799805200": {
+  "data": {
+   "byr": "Poeti",
+   "pi": "7278",
+   "pim": "content/file/e041a72fb7e245b5935420398b495e80.png",
+   "pn": "Poreba",
+   "t": 1,
+   "tid": "77",
+   "tim": "content/file/0316d4ec54e94ae4afac4ba34fcec8de.svg",
+   "trp": 11222999
+  },
+  "dt": "2026-12-26T23:59:58Z",
+  "t": 15
+ },
+ "13800114122": {
+  "data": {
+   "fn": "Ermedin",
+   "iposl": false,
+   "ln": "Demirović",
+   "mv": 15669867,
+   "pi": "2854",
+   "pim": "content/file/80dff151ca80494294c4872fe9d6d725.png",
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg"
+  },
+  "dt": "2026-12-27T00:49:28Z",
+  "t": 3
+ },
+ "13800936653": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "6292",
+   "pim": "content/file/c747e1ad35ed44f4afbc5de1075d8bf1.png",
+   "pn": "Hansen",
+   "t": 1,
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg",
+   "trp": 10699999
+  },
+  "dt": "2026-12-27T03:31:47Z",
+  "t": 15
+ },
+ "13801121099": {
+  "data": {
+   "fn": "Enzo",
+   "iposl": false,
+   "ln": "Leopold",
+   "mv": 500000,
+   "pi": "3516",
+   "pim": "content/file/55c63aaaf1484294892e8cc74ad7b53d.png",
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg"
+  },
+  "dt": "2026-12-27T04:10:41Z",
+  "t": 3
+ },
+ "13801203248": {
+  "data": {
+   "byr": "Umut_Doppel10",
+   "pi": "9224",
+   "pim": "content/file/9f0800bc0d18427ebfd3b4a9089dd165.png",
+   "pn": "Zimmerschied",
+   "t": 1,
+   "tid": "77",
+   "tim": "content/file/0316d4ec54e94ae4afac4ba34fcec8de.svg",
+   "trp": 7389999
+  },
+  "dt": "2026-12-27T04:28:56Z",
+  "t": 15
+ },
+ "13801407926": {
+  "data": {
+   "fn": "Nathaniel",
+   "iposl": false,
+   "ln": "Brown",
+   "mv": 26053362,
+   "pi": "3543",
+   "pim": "content/file/4dd49322843644839bb43182b3a8b68b.png",
+   "tid": "2",
+   "tim": "content/file/ff70df040a9f4179a7b45219225a2273.svg"
+  },
+  "dt": "2026-12-27T05:11:47Z",
+  "t": 3
+ },
+ "13802288219": {
+  "data": {
+   "bn": 60000,
+   "day": 83
+  },
+  "dt": "2026-12-27T07:56:24Z",
+  "t": 22
+ },
+ "13802723507": {
+  "data": {
+   "byr": "Poeti",
+   "pi": "15283",
+   "pim": "content/file/a88b98f2845e4a508b7e59e2bce5ff27.png",
+   "pn": "Adeline",
+   "t": 1,
+   "tid": "6",
+   "tim": "content/file/c9b7d8772f324f9badeb285af4c5810a.svg",
+   "trp": 6119999
+  },
+  "dt": "2026-12-27T09:03:16Z",
+  "t": 15
+ },
+ "13802723594": {
+  "data": {
+   "d": "Own a team with a value of 150 mil.",
+   "n": "Team value silver",
+   "t": 401
+  },
+  "dt": "2026-12-27T09:03:16Z",
+  "t": 26
+ },
+ "13802903735": {
+  "data": {
+   "fn": "Keke",
+   "iposl": false,
+   "ln": "Topp",
+   "mv": 500000,
+   "pi": "3166",
+   "pim": "content/file/3b2c4046987d46a6a2afe1a90455d7ea.png",
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg"
+  },
+  "dt": "2026-12-27T09:30:38Z",
+  "t": 3
+ },
+ "13803507488": {
+  "data": {
+   "byr": "Poeti",
+   "pi": "11748",
+   "pim": "content/file/4fc954ae0ffd4f5ab6d58a98b51cccd9.png",
+   "pn": "Mohya",
+   "t": 1,
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg",
+   "trp": 17229999
+  },
+  "dt": "2026-12-27T11:06:03Z",
+  "t": 15
+ },
+ "13803674309": {
+  "data": {
+   "fn": "Shuto",
+   "iposl": false,
+   "ln": "Machino",
+   "mv": 3378887,
+   "pi": "6199",
+   "pim": "content/file/cefff6eb5d884a94b7d3b2ffb53b760c.png",
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg"
+  },
+  "dt": "2026-12-27T11:33:13Z",
+  "t": 3
+ },
+ "13803959174": {
+  "data": {
+   "byr": "Ullinator",
+   "pi": "10114",
+   "pim": "content/file/d823612bd32f4715b90b0c7b626973ac.png",
+   "pn": "Chukwuemeka",
+   "t": 1,
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg",
+   "trp": 7222229
+  },
+  "dt": "2026-12-27T12:20:51Z",
+  "t": 15
+ },
+ "13804067756": {
+  "data": {
+   "fn": "Nicolas",
+   "iposl": false,
+   "ln": "Seiwald",
+   "mv": 1015417,
+   "pi": "6176",
+   "pim": "content/file/5320dfb79fb348369e61599e552840b0.png",
+   "tid": "43",
+   "tim": "content/file/29ceb88867954b548ca9e27d39d050c2.svg"
+  },
+  "dt": "2026-12-27T12:39:06Z",
+  "t": 3
+ },
+ "13804197965": {
+  "data": {
+   "byr": "Poeti",
+   "pi": "7275",
+   "pim": "content/file/aa2d99e5647f41be9c144d86afcdde54.png",
+   "pn": "Santos",
+   "t": 1,
+   "tid": "4",
+   "tim": "content/file/422de82bee3b47eb898699d6d27095ba.svg",
+   "trp": 2889899
+  },
+  "dt": "2026-12-27T13:01:47Z",
+  "t": 15
  }
 }
