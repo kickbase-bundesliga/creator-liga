@@ -10597,5 +10597,160 @@
   },
   "dt": "2026-12-29T14:35:06Z",
   "t": 3
+ },
+ "13821265451": {
+  "data": {
+   "fn": "Josip",
+   "iposl": false,
+   "ln": "Juranović",
+   "mv": 1297318,
+   "pi": "4598",
+   "pim": "content/file/17ce8593891544bbae052579071e5c45.png",
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg"
+  },
+  "dt": "2026-12-29T15:38:57Z",
+  "t": 3
+ },
+ "13821601898": {
+  "data": {
+   "fn": "Bryan",
+   "iposl": false,
+   "ln": "Lasme",
+   "mv": 500000,
+   "pi": "3022",
+   "pim": "content/file/6d9b657ab2d344489ddbeb2c0422bad4.png",
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg"
+  },
+  "dt": "2026-12-29T16:45:51Z",
+  "t": 3
+ },
+ "13821720413": {
+  "data": {
+   "byr": "Kickbase Kis",
+   "pi": "11591",
+   "pim": "content/file/2d15f1ede167438698d92ddc037e6abe.png",
+   "pn": "Lenz",
+   "t": 1,
+   "tid": "14",
+   "tim": "content/file/5212904732a04199aab426e44067347c.svg",
+   "trp": 533365
+  },
+  "dt": "2026-12-29T17:09:47Z",
+  "t": 15
+ },
+ "13821932957": {
+  "data": {
+   "fn": "Lasse",
+   "iposl": false,
+   "ln": "Günther",
+   "mv": 9907919,
+   "pi": "3026",
+   "pim": "content/file/efd54edaa770405ba5107ab4d8e895ec.png",
+   "tid": "77",
+   "tim": "content/file/0316d4ec54e94ae4afac4ba34fcec8de.svg"
+  },
+  "dt": "2026-12-29T17:50:58Z",
+  "t": 3
+ },
+ "13822829750": {
+  "data": {
+   "byr": "1. FC Torschuss (Lorenz)",
+   "pi": "14911",
+   "pim": "content/file/7462061e1e7843ffb7efaa2fe7e2b5f5.png",
+   "pn": "Lippmann",
+   "t": 1,
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg",
+   "trp": 545009
+  },
+  "dt": "2026-12-29T20:29:45Z",
+  "t": 15
+ },
+ "13823035931": {
+  "data": {
+   "fn": "Janik",
+   "iposl": false,
+   "ln": "Haberer",
+   "mv": 4714261,
+   "pi": "1553",
+   "pim": "content/file/ce496ba0469a4a3b80d18b665d7466c0.png",
+   "prurl": "pool/players/1553.jpg",
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg"
+  },
+  "dt": "2026-12-29T21:04:36Z",
+  "t": 3
+ },
+ "13823112839": {
+  "data": {
+   "byr": "Melo | Punktelieferanten ",
+   "pi": "2125",
+   "pim": "content/file/50008e312d584e419fc78f1d54151bc3.png",
+   "pn": "Beste",
+   "t": 1,
+   "tid": "5",
+   "tim": "content/file/6c1a9f14b668493283f966834891aa70.svg",
+   "trp": 19750000
+  },
+  "dt": "2026-12-29T21:16:25Z",
+  "t": 15
+ },
+ "13823155247": {
+  "data": {
+   "byr": "96.momente",
+   "pi": "3027",
+   "pim": "content/file/599aac2ada574e618a4b2ef6956cd9b3.png",
+   "pn": "Pieringer",
+   "t": 1,
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg",
+   "trp": 3333333
+  },
+  "dt": "2026-12-29T21:23:19Z",
+  "t": 15
+ },
+ "13823415641": {
+  "data": {
+   "fn": "Gideon",
+   "iposl": false,
+   "ln": "Mensah",
+   "mv": 1845198,
+   "pi": "14140",
+   "pim": "content/file/a4957535b96846bc99fb9f5441800b02.png",
+   "tid": "28",
+   "tim": "content/file/dca70c4089fd4623932b245c0e81eaba.svg"
+  },
+  "dt": "2026-12-29T22:08:28Z",
+  "t": 3
+ },
+ "13823852411": {
+  "data": {
+   "pi": "4589",
+   "pim": "content/file/30199653f3bb49e4893c86fb81d21361.png",
+   "pn": "Diehl",
+   "slr": "Kickbase Kis",
+   "t": 2,
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg",
+   "trp": 500000
+  },
+  "dt": "2026-12-29T23:12:58Z",
+  "t": 15
+ },
+ "13823886833": {
+  "data": {
+   "fn": "Kaishu",
+   "iposl": false,
+   "ln": "Sano",
+   "mv": 16658964,
+   "pi": "8307",
+   "pim": "content/file/aa2bb0e7fba5493db89b7b6646147ddc.png",
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg"
+  },
+  "dt": "2026-12-29T23:16:23Z",
+  "t": 3
  }
 }
