@@ -10320,5 +10320,282 @@
   },
   "dt": "2026-12-29T02:27:50Z",
   "t": 3
+ },
+ "13817605823": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "2939",
+   "pim": "content/file/ad1d45d7174946f9bf619a95a2fd1e07.png",
+   "pn": "Dinkçi",
+   "t": 1,
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg",
+   "trp": 11900077
+  },
+  "dt": "2026-12-29T04:53:15Z",
+  "t": 15
+ },
+ "13817873099": {
+  "data": {
+   "fn": "Jan-Niklas",
+   "iposl": false,
+   "ln": "Beste",
+   "mv": 17166859,
+   "pi": "2125",
+   "pim": "content/file/50008e312d584e419fc78f1d54151bc3.png",
+   "prurl": "pool/players/2125.jpg",
+   "tid": "5",
+   "tim": "content/file/6c1a9f14b668493283f966834891aa70.svg"
+  },
+  "dt": "2026-12-29T05:43:20Z",
+  "t": 3
+ },
+ "13818246710": {
+  "data": {
+   "fn": "Tom",
+   "iposl": false,
+   "ln": "Wisbereit",
+   "mv": 500000,
+   "pi": "13671",
+   "pim": "content/file/487a6f69783d4bf69fa8c1b023e108e1.png",
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg"
+  },
+  "dt": "2026-12-29T06:48:18Z",
+  "t": 3
+ },
+ "13818271358": {
+  "data": {
+   "bn": 80000,
+   "day": 85
+  },
+  "dt": "2026-12-29T06:52:46Z",
+  "t": 22
+ },
+ "13818392789": {
+  "data": {
+   "byr": "Kickbase Kis",
+   "pi": "9615",
+   "pim": "content/file/4aee2e4168564f5e94d30aa4876c1170.png",
+   "pn": "Al Dakhil",
+   "t": 1,
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg",
+   "trp": 501125
+  },
+  "dt": "2026-12-29T07:12:39Z",
+  "t": 15
+ },
+ "13818652220": {
+  "data": {
+   "fn": "Daniel",
+   "iposl": false,
+   "ln": "Svensson",
+   "mv": 17661903,
+   "pi": "10115",
+   "pim": "content/file/da063055c5d14c798dd8d7427fb2a48f.png",
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg"
+  },
+  "dt": "2026-12-29T07:53:14Z",
+  "t": 3
+ },
+ "13818736526": {
+  "data": {
+   "pi": "3492",
+   "pim": "content/file/b4ad73b6a3334bf8a2efdbe5b1d7e19c.png",
+   "pn": "Hoffmeier",
+   "slr": "1. FC Torschuss (Lorenz)",
+   "t": 2,
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg",
+   "trp": 500000
+  },
+  "dt": "2026-12-29T08:06:29Z",
+  "t": 15
+ },
+ "13819416977": {
+  "data": {
+   "byr": "Umut_Doppel10",
+   "pi": "11186",
+   "pim": "content/file/41180e5bf4d046fbb3c24268c49459cb.png",
+   "pn": "Maluze",
+   "t": 1,
+   "tid": "4",
+   "tim": "content/file/422de82bee3b47eb898699d6d27095ba.svg",
+   "trp": 11899999
+  },
+  "dt": "2026-12-29T09:57:16Z",
+  "t": 15
+ },
+ "13819483241": {
+  "data": {
+   "fn": "Daniel",
+   "iposl": false,
+   "ln": "Heuer Fernandes",
+   "mv": 11638740,
+   "pi": "1863",
+   "pim": "content/file/25bb5ce570244f8296d6e817316ad707.png",
+   "prurl": "pool/players/1863.jpg",
+   "tid": "6",
+   "tim": "content/file/c9b7d8772f324f9badeb285af4c5810a.svg"
+  },
+  "dt": "2026-12-29T10:08:32Z",
+  "t": 3
+ },
+ "13819538444": {
+  "data": {
+   "byr": "DoppelZehn_Felix",
+   "pi": "1964",
+   "pim": "content/file/211c165645f84bc08e3bac17e3ba0dcf.png",
+   "pn": "Götze",
+   "t": 1,
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg",
+   "trp": 7158999
+  },
+  "dt": "2026-12-29T10:18:29Z",
+  "t": 15
+ },
+ "13819859462": {
+  "data": {
+   "fn": "Nikola",
+   "iposl": false,
+   "ln": "Katic",
+   "mv": 15644083,
+   "pi": "11255",
+   "pim": "content/file/74d1dd6590234bdb8e0d4bd266d6c531.png",
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg"
+  },
+  "dt": "2026-12-29T11:14:28Z",
+  "t": 3
+ },
+ "13820456465": {
+  "data": {
+   "byr": "Kickbase Kis",
+   "pi": "10004",
+   "pim": "content/file/0a607bef8a9448cabbf3308c90e0dc6f.png",
+   "pn": "Ebnoutalib",
+   "t": 1,
+   "tid": "4",
+   "tim": "content/file/422de82bee3b47eb898699d6d27095ba.svg",
+   "trp": 26888800
+  },
+  "dt": "2026-12-29T13:03:11Z",
+  "t": 15
+ },
+ "13820501831": {
+  "data": {
+   "byr": "96.momente",
+   "pi": "2126",
+   "pim": "content/file/a2a3879632fd4e479daae037b70d0ada.png",
+   "pn": "Kühn",
+   "t": 1,
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg",
+   "trp": 700000
+  },
+  "dt": "2026-12-29T13:11:16Z",
+  "t": 15
+ },
+ "13820577410": {
+  "data": {
+   "fn": "Jamie",
+   "iposl": false,
+   "ln": "Leweling",
+   "mv": 8808726,
+   "pi": "2988",
+   "pim": "content/file/c9e7ad1b174e48d8aaf075b0bc0bb13d.png",
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg"
+  },
+  "dt": "2026-12-29T13:26:13Z",
+  "t": 3
+ },
+ "13820760224": {
+  "data": {
+   "byr": "Ullinator",
+   "pi": "7282",
+   "pim": "content/file/581d084f390f47a38c3d2d35085fb1e4.png",
+   "pn": "Deman",
+   "t": 1,
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg",
+   "trp": 8555559
+  },
+  "dt": "2026-12-29T14:00:48Z",
+  "t": 15
+ },
+ "13820921744": {
+  "data": {
+   "byr": "Kickbase Kis",
+   "pi": "2694",
+   "pim": "content/file/11b094668fbf453fa70c2bcce7ffa8e8.png",
+   "pn": "Stiller",
+   "t": 1,
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg",
+   "trp": 25675589
+  },
+  "dt": "2026-12-29T14:31:37Z",
+  "t": 15
+ },
+ "13820922188": {
+  "data": {
+   "pi": "7696",
+   "pim": "content/file/ab74d9253f714c34b29783c84700fd13.png",
+   "pn": "Labrović",
+   "slr": "Ullinator",
+   "t": 2,
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg",
+   "trp": 500000
+  },
+  "dt": "2026-12-29T14:31:58Z",
+  "t": 15
+ },
+ "13820922224": {
+  "data": {
+   "pi": "11253",
+   "pim": "content/file/f16357c0983747ef91bacb8d05cc8499.png",
+   "pn": "Mickelson",
+   "slr": "Ullinator",
+   "t": 2,
+   "tid": "77",
+   "tim": "content/file/0316d4ec54e94ae4afac4ba34fcec8de.svg",
+   "trp": 500000
+  },
+  "dt": "2026-12-29T14:32:00Z",
+  "t": 15
+ },
+ "13820922245": {
+  "data": {
+   "pi": "11261",
+   "pim": "content/file/4678b1fe37904abeb5122cf3927324dc.png",
+   "pn": "Kawasaki",
+   "slr": "Ullinator",
+   "t": 2,
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg",
+   "trp": 500000
+  },
+  "dt": "2026-12-29T14:32:03Z",
+  "t": 15
+ },
+ "13820936612": {
+  "data": {
+   "fn": "Konrad",
+   "iposl": false,
+   "ln": "Laimer",
+   "mv": 9238058,
+   "pi": "2038",
+   "pim": "content/file/cb9d5de1bbd14bf0915f1ec819569c17.png",
+   "prurl": "pool/players/2038.jpg",
+   "tid": "2",
+   "tim": "content/file/ff70df040a9f4179a7b45219225a2273.svg"
+  },
+  "dt": "2026-12-29T14:35:06Z",
+  "t": 3
  }
 }
