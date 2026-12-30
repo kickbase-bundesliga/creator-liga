@@ -10808,5 +10808,210 @@
   },
   "dt": "2026-12-30T01:39:48Z",
   "t": 15
+ },
+ "13825077380": {
+  "data": {
+   "fn": "Jordy",
+   "iposl": false,
+   "ln": "Makengo",
+   "mv": 21694196,
+   "pi": "7215",
+   "pim": "content/file/fd0567aa1f2a49ac97f7b4bdc6aa87a7.png",
+   "tid": "5",
+   "tim": "content/file/6c1a9f14b668493283f966834891aa70.svg"
+  },
+  "dt": "2026-12-30T02:31:23Z",
+  "t": 3
+ },
+ "13825412087": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "4598",
+   "pim": "content/file/17ce8593891544bbae052579071e5c45.png",
+   "pn": "Juranović",
+   "t": 1,
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg",
+   "trp": 2022699
+  },
+  "dt": "2026-12-30T03:42:13Z",
+  "t": 15
+ },
+ "13825426592": {
+  "data": {
+   "byr": "96.momente",
+   "pi": "849",
+   "pim": "content/file/c5a005a8dbaa4237a4d0cb0304ac67a0.png",
+   "pn": "Kleindienst",
+   "t": 1,
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg",
+   "trp": 13000000
+  },
+  "dt": "2026-12-30T03:44:45Z",
+  "t": 15
+ },
+ "13825431893": {
+  "data": {
+   "byr": "Patrick Nießen",
+   "pi": "2400",
+   "pim": "content/file/0133043125be433d91c3b93eb502aebe.png",
+   "pn": "Trimmel",
+   "t": 1,
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg",
+   "trp": 3109030
+  },
+  "dt": "2026-12-30T03:45:45Z",
+  "t": 15
+ },
+ "13825723190": {
+  "data": {
+   "fn": "Yussuf",
+   "iposl": false,
+   "ln": "Poulsen",
+   "mv": 2728831,
+   "pi": "1865",
+   "pim": "content/file/b3e645c3a34347808d97e722fcbe2ced.png",
+   "prurl": "pool/players/1865.jpg",
+   "tid": "6",
+   "tim": "content/file/c9b7d8772f324f9badeb285af4c5810a.svg"
+  },
+  "dt": "2026-12-30T04:46:41Z",
+  "t": 3
+ },
+ "13826078054": {
+  "data": {
+   "fn": "Matheo",
+   "iposl": false,
+   "ln": "Raab",
+   "mv": 500000,
+   "pi": "3419",
+   "pim": "content/file/6f65c492a85a491b94cd3b8a37bae6f8.png",
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg"
+  },
+  "dt": "2026-12-30T05:55:48Z",
+  "t": 3
+ },
+ "13826463941": {
+  "data": {
+   "fn": "Young-Woo",
+   "iposl": false,
+   "ln": "Seol",
+   "mv": 500000,
+   "pi": "13806",
+   "pim": "content/file/289057255d0a4849abe36e235dc92700.png",
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg"
+  },
+  "dt": "2026-12-30T07:02:42Z",
+  "t": 3
+ },
+ "13826871956": {
+  "data": {
+   "fn": "Timur",
+   "iposl": false,
+   "ln": "Gayret",
+   "mv": 500000,
+   "pi": "14914",
+   "pim": "content/file/174077d2fba447fbb8a0e46a12d28245.png",
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg"
+  },
+  "dt": "2026-12-30T08:07:37Z",
+  "t": 3
+ },
+ "13827299216": {
+  "data": {
+   "fn": "Leon",
+   "iposl": false,
+   "ln": "Avdullahu",
+   "mv": 14067270,
+   "pi": "11162",
+   "pim": "content/file/230d50a8b10246099c72927092700138.png",
+   "tid": "14",
+   "tim": "content/file/5212904732a04199aab426e44067347c.svg"
+  },
+  "dt": "2026-12-30T09:15:38Z",
+  "t": 3
+ },
+ "13827420998": {
+  "data": {
+   "bn": 90000,
+   "day": 86
+  },
+  "dt": "2026-12-30T09:36:39Z",
+  "t": 22
+ },
+ "13827683564": {
+  "data": {
+   "fn": "Luka",
+   "iposl": false,
+   "ln": "Duric",
+   "mv": 500000,
+   "pi": "10048",
+   "pim": "content/file/fdce53ba9bff4a39b30dda997ad991ee.png",
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg"
+  },
+  "dt": "2026-12-30T10:21:37Z",
+  "t": 3
+ },
+ "13828063790": {
+  "data": {
+   "byr": "Umut_Doppel10",
+   "pi": "2141",
+   "pim": "content/file/938a124759354a928af165b155e6925a.png",
+   "pn": "Baku",
+   "t": 1,
+   "tid": "43",
+   "tim": "content/file/29ceb88867954b548ca9e27d39d050c2.svg",
+   "trp": 21589999
+  },
+  "dt": "2026-12-30T11:29:23Z",
+  "t": 15
+ },
+ "13828076732": {
+  "data": {
+   "fn": "Mikey",
+   "iposl": false,
+   "ln": "Moore",
+   "mv": 12274192,
+   "pi": "17282",
+   "pim": "content/file/683b97d6fc504c82bc5b1f65b9062537.png",
+   "tid": "28",
+   "tim": "content/file/dca70c4089fd4623932b245c0e81eaba.svg"
+  },
+  "dt": "2026-12-30T11:31:38Z",
+  "t": 3
+ },
+ "13828416788": {
+  "data": {
+   "fn": "Maarten",
+   "iposl": false,
+   "ln": "Vandevoordt",
+   "mv": 23045276,
+   "pi": "8227",
+   "pim": "content/file/1aa808600ddb4c5b9883e7caedba5966.png",
+   "tid": "43",
+   "tim": "content/file/29ceb88867954b548ca9e27d39d050c2.svg"
+  },
+  "dt": "2026-12-30T12:33:33Z",
+  "t": 3
+ },
+ "13828864484": {
+  "data": {
+   "byr": "1. FC Torschuss (Lorenz)",
+   "pi": "3029",
+   "pim": "content/file/98ab54f781d048c8b864ceba5bc2f7d4.png",
+   "pn": "Ljubičić",
+   "t": 1,
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg",
+   "trp": 6822299
+  },
+  "dt": "2026-12-30T13:58:52Z",
+  "t": 15
  }
 }
