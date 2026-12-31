@@ -11460,5 +11460,202 @@
   },
   "dt": "2026-12-31T13:32:47Z",
   "t": 3
+ },
+ "13837106432": {
+  "data": {
+   "fn": "Tim",
+   "iposl": false,
+   "ln": "Lemperle",
+   "mv": 5256736,
+   "pi": "2803",
+   "pim": "content/file/531648f7c8e7446883243fb819e94d82.png",
+   "tid": "14",
+   "tim": "content/file/5212904732a04199aab426e44067347c.svg"
+  },
+  "dt": "2026-12-31T14:33:36Z",
+  "t": 3
+ },
+ "13837244273": {
+  "data": {
+   "pi": "2445",
+   "pim": "content/file/0e9c65b96cb040e5bd1a1d2127c167c9.png",
+   "pn": "Funk",
+   "slr": "1. FC Torschuss (Lorenz)",
+   "t": 2,
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg",
+   "trp": 500000
+  },
+  "dt": "2026-12-31T15:00:44Z",
+  "t": 15
+ },
+ "13837401785": {
+  "data": {
+   "byr": "DoppelZehn_Felix",
+   "pi": "2232",
+   "pim": "content/file/90c9ea6f2e3c49fd8dc4455a289facd0.png",
+   "pn": "Mwene",
+   "t": 1,
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg",
+   "trp": 6858999
+  },
+  "dt": "2026-12-31T15:31:29Z",
+  "t": 15
+ },
+ "13837451024": {
+  "data": {
+   "fn": "Nathan",
+   "iposl": false,
+   "ln": "De Cat",
+   "mv": 500000,
+   "pi": "15262",
+   "pim": "content/file/8c55d861342c440b9966f1cd6dc86f29.png",
+   "tid": "14",
+   "tim": "content/file/5212904732a04199aab426e44067347c.svg"
+  },
+  "dt": "2026-12-31T15:41:28Z",
+  "t": 3
+ },
+ "13837583369": {
+  "data": {
+   "byr": "1. FC Torschuss (Lorenz)",
+   "pi": "7684",
+   "pim": "content/file/32f09c0466e841d9b4a857646e36bd8c.png",
+   "pn": "Aebischer",
+   "slr": "Patrick Nießen",
+   "t": 1,
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg",
+   "trp": 6999999
+  },
+  "dt": "2026-12-31T16:07:14Z",
+  "t": 15
+ },
+ "13837764326": {
+  "data": {
+   "fn": "Jonas",
+   "iposl": false,
+   "ln": "Urbig",
+   "mv": 11707238,
+   "pi": "3072",
+   "pim": "content/file/7305496deb014e31a4001d36894c457d.png",
+   "tid": "2",
+   "tim": "content/file/ff70df040a9f4179a7b45219225a2273.svg"
+  },
+  "dt": "2026-12-31T16:44:17Z",
+  "t": 3
+ },
+ "13838691767": {
+  "data": {
+   "byr": "Kickbase Kis",
+   "pi": "7239",
+   "pim": "content/file/14ced344f69a48a5aeed3cbdcd5938da.png",
+   "pn": "Finkgräfe",
+   "t": 1,
+   "tid": "43",
+   "tim": "content/file/29ceb88867954b548ca9e27d39d050c2.svg",
+   "trp": 2124567
+  },
+  "dt": "2026-12-31T19:51:02Z",
+  "t": 15
+ },
+ "13838706500": {
+  "data": {
+   "byr": "Ullinator",
+   "pi": "9684",
+   "pim": "content/file/6fcd0e7bf78f4355ac28aecef9efb589.png",
+   "pn": "Claude-Maurice",
+   "t": 1,
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg",
+   "trp": 15500000
+  },
+  "dt": "2026-12-31T19:54:04Z",
+  "t": 15
+ },
+ "13838737904": {
+  "data": {
+   "fn": "Samuele",
+   "iposl": false,
+   "ln": "Inácio",
+   "mv": 500000,
+   "pi": "11100",
+   "pim": "content/file/3990db0656bc411cac06104a42bdb903.png",
+   "tid": "3",
+   "tim": "content/file/dc3d63ae79bf4282a4107bafcd572b99.svg"
+  },
+  "dt": "2026-12-31T20:01:08Z",
+  "t": 3
+ },
+ "13838842361": {
+  "data": {
+   "byr": "Simon | Punktelieferanten",
+   "pi": "3318",
+   "pim": "content/file/4f3abfff728148fda062801c5af46204.png",
+   "pn": "Königsdörffer",
+   "t": 1,
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg",
+   "trp": 5999999
+  },
+  "dt": "2026-12-31T20:22:50Z",
+  "t": 15
+ },
+ "13839063029": {
+  "data": {
+   "fn": "Oliver",
+   "iposl": false,
+   "ln": "Batista Meier",
+   "mv": 500000,
+   "pi": "2301",
+   "pim": "content/file/80153ba03a7849fdae3b398764d24b18.png",
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg"
+  },
+  "dt": "2026-12-31T21:09:15Z",
+  "t": 3
+ },
+ "13839406154": {
+  "data": {
+   "fn": "Warmed",
+   "iposl": false,
+   "ln": "Omari",
+   "mv": 2497127,
+   "pi": "11752",
+   "pim": "content/file/6565bd5f9c14426aad721f006cf6f971.png",
+   "tid": "6",
+   "tim": "content/file/c9b7d8772f324f9badeb285af4c5810a.svg"
+  },
+  "dt": "2026-12-31T22:15:10Z",
+  "t": 3
+ },
+ "13839487328": {
+  "data": {
+   "byr": "Poeti",
+   "pi": "13806",
+   "pim": "content/file/289057255d0a4849abe36e235dc92700.png",
+   "pn": "Seol",
+   "t": 1,
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg",
+   "trp": 750000
+  },
+  "dt": "2026-12-31T22:32:02Z",
+  "t": 15
+ },
+ "13839813926": {
+  "data": {
+   "fn": "Moussa",
+   "iposl": false,
+   "ln": "Sylla",
+   "mv": 5765983,
+   "pi": "8222",
+   "pim": "content/file/9e29701cd06e47cb89a5e43674193068.png",
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg"
+  },
+  "dt": "2026-12-31T23:25:18Z",
+  "t": 3
  }
 }
