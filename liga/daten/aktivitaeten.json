@@ -11657,5 +11657,408 @@
   },
   "dt": "2026-12-31T23:25:18Z",
   "t": 3
+ },
+ "13840230047": {
+  "data": {
+   "pi": "4598",
+   "pim": "content/file/17ce8593891544bbae052579071e5c45.png",
+   "pn": "Juranović",
+   "slr": "Kickbasekobold ",
+   "t": 2,
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg",
+   "trp": 1461768
+  },
+  "dt": "2027-01-01T00:17:11Z",
+  "t": 15
+ },
+ "13840303061": {
+  "data": {
+   "pi": "14911",
+   "pim": "content/file/7462061e1e7843ffb7efaa2fe7e2b5f5.png",
+   "pn": "Lippmann",
+   "slr": "1. FC Torschuss (Lorenz)",
+   "t": 2,
+   "tid": "29",
+   "tim": "content/file/ce455adfd794457f9ab90f7bab522812.svg",
+   "trp": 500000
+  },
+  "dt": "2027-01-01T00:27:54Z",
+  "t": 15
+ },
+ "13840381268": {
+  "data": {
+   "pi": "3318",
+   "pim": "content/file/4f3abfff728148fda062801c5af46204.png",
+   "pn": "Königsdörffer",
+   "slr": "Simon | Punktelieferanten",
+   "t": 2,
+   "tid": "18",
+   "tim": "content/file/d4ac9675b44944039d463837f888cb1c.svg",
+   "trp": 6005046
+  },
+  "dt": "2027-01-01T00:39:20Z",
+  "t": 15
+ },
+ "13840476899": {
+  "data": {
+   "byr": "Kickbasekobold ",
+   "pi": "7781",
+   "pim": "content/file/79854e5f8e024f4cac5b935b26f557ef.png",
+   "pn": "Sauer",
+   "t": 1,
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg",
+   "trp": 2543216
+  },
+  "dt": "2027-01-01T00:53:19Z",
+  "t": 15
+ },
+ "13840721207": {
+  "data": {
+   "byr": "Patrick Nießen",
+   "pi": "8227",
+   "pim": "content/file/1aa808600ddb4c5b9883e7caedba5966.png",
+   "pn": "Vandevoordt",
+   "t": 1,
+   "tid": "43",
+   "tim": "content/file/29ceb88867954b548ca9e27d39d050c2.svg",
+   "trp": 23305020
+  },
+  "dt": "2027-01-01T01:29:39Z",
+  "t": 15
+ },
+ "13840752644": {
+  "data": {
+   "fn": "Yukhym",
+   "iposl": false,
+   "ln": "Konoplia",
+   "mv": 500000,
+   "pi": "7774",
+   "pim": "content/file/37facc3b42e54ca4aa5a24fb0c96cc4d.png",
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg"
+  },
+  "dt": "2027-01-01T01:34:38Z",
+  "t": 3
+ },
+ "13840792871": {
+  "data": {
+   "byr": "datitato",
+   "pi": "13433",
+   "pim": "content/file/46eac50def834b9983f1475d94d28249.png",
+   "pn": "Lemke",
+   "t": 1,
+   "tid": "6",
+   "tim": "content/file/c9b7d8772f324f9badeb285af4c5810a.svg",
+   "trp": 1866666
+  },
+  "dt": "2027-01-01T01:40:45Z",
+  "t": 15
+ },
+ "13840819559": {
+  "data": {
+   "pi": "2988",
+   "pim": "content/file/c9e7ad1b174e48d8aaf075b0bc0bb13d.png",
+   "pn": "Leweling",
+   "slr": "Kickbase Kis",
+   "t": 2,
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg",
+   "trp": 8282957
+  },
+  "dt": "2027-01-01T01:45:16Z",
+  "t": 15
+ },
+ "13841136254": {
+  "data": {
+   "fn": "Niklas",
+   "iposl": false,
+   "ln": "Stark",
+   "mv": 500000,
+   "pi": "157",
+   "pim": "content/file/47d350de3ba7487dad6fff58c11b5910.png",
+   "prurl": "pool/players/157.jpg",
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg"
+  },
+  "dt": "2027-01-01T02:40:45Z",
+  "t": 3
+ },
+ "13841224382": {
+  "data": {
+   "byr": "Melo | Punktelieferanten ",
+   "pi": "17282",
+   "pim": "content/file/683b97d6fc504c82bc5b1f65b9062537.png",
+   "pn": "Moore",
+   "t": 1,
+   "tid": "28",
+   "tim": "content/file/dca70c4089fd4623932b245c0e81eaba.svg",
+   "trp": 14350000
+  },
+  "dt": "2027-01-01T02:56:56Z",
+  "t": 15
+ },
+ "13841468618": {
+  "data": {
+   "fn": "Andrej",
+   "iposl": false,
+   "ln": "Ilic",
+   "mv": 5102350,
+   "pi": "9683",
+   "pim": "content/file/1a56a70bd0c1483894bc78d61bf30f46.png",
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg"
+  },
+  "dt": "2027-01-01T03:45:02Z",
+  "t": 3
+ },
+ "13841572697": {
+  "data": {
+   "byr": "datitato",
+   "pi": "2176",
+   "pim": "content/file/fd6c0b5e138c4a7382c1f0eade49e3f9.png",
+   "pn": "Höler",
+   "t": 1,
+   "tid": "5",
+   "tim": "content/file/6c1a9f14b668493283f966834891aa70.svg",
+   "trp": 4000044
+  },
+  "dt": "2027-01-01T04:06:07Z",
+  "t": 15
+ },
+ "13841780483": {
+  "data": {
+   "fn": "Bara Sapoko",
+   "iposl": false,
+   "ln": "Ndiaye",
+   "mv": 835071,
+   "pi": "12314",
+   "pim": "content/file/68a7688ebea44fc49865d84afbf17a38.png",
+   "tid": "2",
+   "tim": "content/file/ff70df040a9f4179a7b45219225a2273.svg"
+  },
+  "dt": "2027-01-01T04:51:15Z",
+  "t": 3
+ },
+ "13841976506": {
+  "data": {
+   "byr": "Kickbase Kis",
+   "pi": "15472",
+   "pim": "content/file/218db4a2d0cb4f89be008597b2e2d9a7.png",
+   "pn": "Daka",
+   "t": 1,
+   "tid": "6",
+   "tim": "content/file/c9b7d8772f324f9badeb285af4c5810a.svg",
+   "trp": 4222568
+  },
+  "dt": "2027-01-01T05:35:00Z",
+  "t": 15
+ },
+ "13842066512": {
+  "data": {
+   "fn": "Marco",
+   "iposl": false,
+   "ln": "Friedl",
+   "mv": 17188785,
+   "pi": "1996",
+   "pim": "content/file/7ab07056637e493d80590700542ee887.png",
+   "prurl": "pool/players/1996.jpg",
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg"
+  },
+  "dt": "2027-01-01T05:54:22Z",
+  "t": 3
+ },
+ "13842343361": {
+  "data": {
+   "fn": "Woo-Yeong",
+   "iposl": true,
+   "ln": "Jeong",
+   "mv": 2748715,
+   "pi": "2302",
+   "pim": "content/file/167f780b883445c1bb79e00354f1e807.png",
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg"
+  },
+  "dt": "2027-01-01T06:55:22Z",
+  "t": 3
+ },
+ "13842549428": {
+  "data": {
+   "bn": 100000,
+   "day": 88
+  },
+  "dt": "2027-01-01T07:38:56Z",
+  "t": 22
+ },
+ "13842645206": {
+  "data": {
+   "fn": "Jan",
+   "iposl": false,
+   "ln": "Leszczynski",
+   "mv": 3307316,
+   "pi": "15181",
+   "pim": "content/file/43eddfa24a0f4db3a737bf045f96d849.png",
+   "tid": "15",
+   "tim": "content/file/7178ef92ad0747a5ad1a05d0783f5088.svg"
+  },
+  "dt": "2027-01-01T07:58:23Z",
+  "t": 3
+ },
+ "13842658115": {
+  "data": {
+   "byr": "1. FC Torschuss (Lorenz)",
+   "pi": "2120",
+   "pim": "content/file/2133891e0645414dbdd7c340023656af.png",
+   "pn": "Nartey",
+   "t": 1,
+   "tid": "9",
+   "tim": "content/file/9a1bb78d0ccf45f895797c0c6d8c4d40.svg",
+   "trp": 6012399
+  },
+  "dt": "2027-01-01T08:00:49Z",
+  "t": 15
+ },
+ "13843003814": {
+  "data": {
+   "fn": "Arijon",
+   "iposl": false,
+   "ln": "Ibrahimović",
+   "mv": 5482952,
+   "pi": "3176",
+   "pim": "content/file/b4cfbc0f86234571bde9445ddb886c46.png",
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg"
+  },
+  "dt": "2027-01-01T09:07:27Z",
+  "t": 3
+ },
+ "13843320671": {
+  "data": {
+   "byr": "KickbaseNerd",
+   "pi": "11570",
+   "pim": "content/file/0f9cbbaaccb148a6ad251ba707b4f099.png",
+   "pn": "Sebulonsen",
+   "t": 1,
+   "tid": "28",
+   "tim": "content/file/dca70c4089fd4623932b245c0e81eaba.svg",
+   "trp": 8802222
+  },
+  "dt": "2027-01-01T10:04:24Z",
+  "t": 15
+ },
+ "13843356692": {
+  "data": {
+   "fn": "Uchenna",
+   "iposl": false,
+   "ln": "Ogundu",
+   "mv": 2469180,
+   "pi": "13479",
+   "pim": "content/file/c9277b2f662b4b60a7ad1b27ddb68201.png",
+   "tid": "13",
+   "tim": "content/file/8d68c946b9774505b8292adfa910d0a0.svg"
+  },
+  "dt": "2027-01-01T10:11:16Z",
+  "t": 3
+ },
+ "13843755134": {
+  "data": {
+   "byr": "Melo | Punktelieferanten ",
+   "pi": "3072",
+   "pim": "content/file/7305496deb014e31a4001d36894c457d.png",
+   "pn": "Urbig",
+   "t": 1,
+   "tid": "2",
+   "tim": "content/file/ff70df040a9f4179a7b45219225a2273.svg",
+   "trp": 14400004
+  },
+  "dt": "2027-01-01T11:19:34Z",
+  "t": 15
+ },
+ "13843757729": {
+  "data": {
+   "fn": "Luca",
+   "iposl": false,
+   "ln": "Waldschmidt",
+   "mv": 500000,
+   "pi": "737",
+   "pim": "content/file/c6c99717a5834cacbb3161877ca3f29f.png",
+   "prurl": "pool/players/737.jpg",
+   "tid": "28",
+   "tim": "content/file/dca70c4089fd4623932b245c0e81eaba.svg"
+  },
+  "dt": "2027-01-01T11:20:08Z",
+  "t": 3
+ },
+ "13844025122": {
+  "data": {
+   "byr": "datitato",
+   "pi": "15313",
+   "pim": "content/file/6e29480ac28c4af59908453b181e813c.png",
+   "pn": "Erevbenagie",
+   "t": 1,
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg",
+   "trp": 2688888
+  },
+  "dt": "2027-01-01T12:05:59Z",
+  "t": 15
+ },
+ "13844119241": {
+  "data": {
+   "fn": "Derrick",
+   "iposl": false,
+   "ln": "Köhn",
+   "mv": 3377895,
+   "pi": "3453",
+   "pim": "content/file/336162df73db46fdb0d35c73c0928582.png",
+   "tid": "40",
+   "tim": "content/file/8f4c7c08ee9b4dca85c28260fc5917bd.svg"
+  },
+  "dt": "2027-01-01T12:22:54Z",
+  "t": 3
+ },
+ "13844505314": {
+  "data": {
+   "fn": "Ron",
+   "iposl": false,
+   "ln": "Schallenberg",
+   "mv": 500000,
+   "pi": "2876",
+   "pim": "content/file/9f2d8e42f6bc438a9b4808262a3b2349.png",
+   "tid": "8",
+   "tim": "content/file/fed743ec085c41a9b2453875157257fe.svg"
+  },
+  "dt": "2027-01-01T13:31:47Z",
+  "t": 3
+ },
+ "13844848472": {
+  "data": {
+   "fn": "Darwin",
+   "iposl": false,
+   "ln": "Soylu",
+   "mv": 500000,
+   "pi": "14926",
+   "pim": "content/file/5cb0e397fead443c8b6edad320c05fb5.png",
+   "tid": "10",
+   "tim": "content/file/82f8ba6f2d9e46119e4deac25a0b5480.svg"
+  },
+  "dt": "2027-01-01T14:33:38Z",
+  "t": 3
+ },
+ "13844868746": {
+  "data": {
+   "byr": "Umut_Doppel10",
+   "pi": "2247",
+   "pim": "content/file/fa1c3a66f0d744b78f3f479329dc3207.png",
+   "pn": "Sosa",
+   "t": 1,
+   "tid": "28",
+   "tim": "content/file/dca70c4089fd4623932b245c0e81eaba.svg",
+   "trp": 17289999
+  },
+  "dt": "2027-01-01T14:37:23Z",
+  "t": 15
  }
 }
